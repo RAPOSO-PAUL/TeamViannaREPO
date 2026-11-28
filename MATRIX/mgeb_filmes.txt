@@ -1,4 +1,4 @@
-#gerado	1795885039861
+#gerado	1795909508054
 1780407	117486	m3u8	Snoopy Apresenta: 12 Dias do Beagle	
 1595124	117446	m3u8	Tipo Irmãs	
 1716604	117420	m3u8	A Família Radical em Clima de Natal	
@@ -4888,7 +4888,7 @@
 40820	104628	mp4	Palco de Ilusões	
 37725	104624	m3u8	Coisas de Meninos e Meninas	
 11933	104623	mp4	Nada Além de Problemas	
-333385	104622	mp4	O Cara Certo	
+333385	104622	m3u8	O Cara Certo	
 14922	104620	m3u8	Finais Felizes	
 14629	104619	mp4	Sabor da Paixão	
 8220	104617	mp4	Maus Hábitos	
@@ -6068,7 +6068,7 @@
 328589	92569	mp4	A Senhora da Van	
 449563	92568	m3u8	Megarromântico	
 488689	92566	mp4	Uma Quase Dupla	
-50725	92565	mp4	Uma Noite Mais que Louca	
+50725	92565	m3u8	Uma Noite Mais que Louca	
 326423	92562	mp4	Um Salão do Barulho 3	
 13680	92558	mp4	Treinando o Papai	
 474335	92557	mp4	Tio Drew	
@@ -7501,7 +7501,7 @@
 582732	6170	m3u8	Batalha dos Zumbis	
 1824	6160	mp4	Como Se Fosse a Primeira Vez	
 930094	6073	m3u8	Vermelho, Branco e Sangue Azul	
-11887	6068	mp4	High School Musical 3: Ano da Formatura	
+11887	6068	m3u8	High School Musical 3: Ano da Formatura	
 10947	6066	mp4	High School Musical	
 1281933	6060	m3u8	Tudo pelo Divórcio	
 842050	6052	mp4	A Festa de Casamento	
@@ -7938,7 +7938,7 @@
 10427	104808	mp4	Morte por Encomenda	
 10410	104789	mp4	Hoffa: Um Homem, Uma Lenda	
 554972	104766	m3u8	Desejo de Justiça	
-4787	104753	mp4	O Sonho de Cassandra	
+4787	104753	m3u8	O Sonho de Cassandra	
 12623	104752	m3u8	Sob Suspeita	
 20876	104704	m3u8	Minhas Idéias Assassinas	
 382272	104693	m3u8	Death Note: Iluminando um Novo Mundo	
@@ -12631,7 +12631,7 @@
 1162172	57420	m3u8	Amor, Sexo e 30 Velinhas	
 672279	55582	mp4	O Buscador	
 214135	55466	mp4	O Lobo Atrás da Porta	
-73	55398	mp4	A Outra História Americana	
+73	55398	m3u8	A Outra História Americana	
 336000	55393	mp4	O Castelo de Vidro	
 4348	55191	mp4	Orgulho e Preconceito	
 1656220	55101	mp4	23.000 Vidas	
@@ -14551,7 +14551,7 @@
 329996	102532	m3u8	Dumbo	
 550084	102516	m3u8	Reunidos no Natal	
 13225	102412	m3u8	Ferngully - As Aventuras de Zack e Crysta na Floresta Tropical	
-277368	102280	mp4	As Férias do Pequeno Nicolau	
+277368	102280	m3u8	As Férias do Pequeno Nicolau	
 1193978	102193	m3u8	Oscar's Handmade Halloween	
 322075	102160	mp4	Patas, Ossos e Rock ’n’ Roll	
 667257	102142	m3u8	Cosas Imposibles	
