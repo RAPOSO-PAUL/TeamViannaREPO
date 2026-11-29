@@ -1,6 +1,366 @@
 {
 "movies":[
 {
+  "tmdb_id":1283819,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1283819"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1283819"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:ukcgo6uxvh7lyx6kgheck2brudpktkfu&dn=Correndo%20em%20Fam%C3%ADlia.2024.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"0emsIMqpdKQ"
+},
+{
+  "tmdb_id":1028955,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1028955"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1028955"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:yqwfz5zwm7a457ekvboosn5xm2ais3xp&dn=Na%20Companhia%20do%20Medo.2022.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"DTDVqXoguKA"
+},
+{
+  "tmdb_id":1017469,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1017469"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1017469"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:52uzywqhfpthdmkrzcdslysfok4rjm7q&dn=Duelo%20de%20Psicopatas.2022.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"yHcQXS8L-RY"
+},
+{
+  "tmdb_id":1506401,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1506401"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1506401"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:hbkmxbaioemi4jyrrovmaom6alfeiclm&dn=O%20Menino.2026.1080p.WEB-DL.x264.DUAL.5.1&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"vsXs3Km6UDw"
+},
+{
+  "tmdb_id":1480665,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1480665"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1480665"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:egermnfo3l6k6zya3jts6y5iacnamqhy&dn=Quas%C3%ADmodo%20-%20A%20Alma%20de%20Paris.2026.1080p.WEB-DL.x264.DUAL.5.1&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"eBfPTW1YaAQ"
+},
+{
+  "tmdb_id":1124509,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1124509"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1124509"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:7hg2ffcjyrhuwudhbgqgzpjpcoxjrpbo&dn=Em%20Outras%20Dimens%C3%B5es.2024.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"4U5Im0gVHT4"
+},
+{
+  "tmdb_id":1180763,
+  "type":"movie",
+  "added_at":"2026-11-28",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1180763"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1180763"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:ihomo64xfywffpz4he4ggeqnacw7j5uo&dn=Sombras%20do%20Medo.2023.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"Hkcl5Xfg1Nc"
+},
+{
+  "tmdb_id":916723,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/916723"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/916723"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:5ckbvjyemgy2gk2sedlqegcvzrstyzkk&dn=Confiss%C3%B5es%20de%20uma%20Mente%20Sem%20Lembran%C3%A7as.2024.1080p.WEB-DL.x264.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"Sk9GqHw9Fuc"
+},
+{
+  "tmdb_id":744940,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/744940"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/744940"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:4uv2ajwj3hzhyjjtnu6urcrmfhgi7c4l&dn=Natal%20Feito%20em%20Casa.2020.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"Vz0xMiwcNVk"
+},
+{
+  "tmdb_id":1278808,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1278808"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1278808"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:p6efeyq2ztwiuune36btmezvbahniail&dn=Cacada%20Alienigena.2024.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"zv8zHQ_I4ig"
+},
+{
+  "tmdb_id":1236471,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1236471"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1236471"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:c4edwtqcfaakakktgbg5fianyzbfsrhv&dn=Anivers%C3%A1rio%20Sangrento.2025.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"VS_yIgqTsaw"
+},
+{
+  "tmdb_id":1026222,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1026222"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1026222"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:demzc7snebrz7a7brcntcet6ywuc572k&dn=Vingan%C3%A7a%20Divina.2024.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"nwTKf9niMIU"
+},
+{
+  "tmdb_id":998757,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/998757"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/998757"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:rxxy4uen6fl4t7ixsvjg5y7qfr2xhhnu&dn=De%20Volta%20%C3%A0%20Arm%C3%AAnia.2022.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"DXp-8SiqLfI"
+},
+{
+  "tmdb_id":842493,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/842493"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/842493"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:dptqejkpylbiqbl5kvmkdpyewv64epit&dn=Maldi%C3%A7%C3%A3o%20Criativa.2022.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ]
+},
+{
+  "tmdb_id":712128,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/712128"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/712128"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:qe4ivddnxu3j32e6mae4c4ya64yf4fm7&dn=Melodia%20Proibida.2022.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"V0DCZbK7GDI"
+},
+{
+  "tmdb_id":994702,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/994702"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/994702"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:rkz6eo26nvttomsdb4gnlgzffqhr6w72&dn=O%20Jogo%20Mais%20Perigoso.2022.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"M7IZGq4XGQA"
+},
+{
+  "tmdb_id":1301214,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1301214"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1301214"},
+    {"name":"1080p Nacional","magnet":"magnet:?xt=urn:btih:fuedij5rjm3mbf4hx7x57g6gjsni76wc&dn=Atena.2025.1080p.WEB-DL.x264.NACIONAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"cOlNoRAjE6U"
+},
+{
+  "tmdb_id":527969,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/527969"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/527969"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:n6wlm4m3mu5n3vbdig3duegwpuzzxylc&dn=O%20%C3%9Altimo%20Acampamento%20de%20Ver%C3%A3o.2023.1080p.WEB-DL.x264.DUAL.2.0"}
+  ],
+  "youtube":"ChCD8_4s0Xk"
+},
+{
+  "tmdb_id":1754449,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1754449"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1754449"},
+    {"name":"1080p Nacional","magnet":"magnet:?xt=urn:btih:34ruluaqnpvxsghvml7tiqq7icrle5gm&dn=Memorias.Sobre.o.Espaco.e.o.Tempo.2026.1080p.WEB-DL.x264.NACIONAL.5.1"}
+  ]
+},
+{
+  "tmdb_id":967370,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/967370"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/967370"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:qlorq2utcjq576i2bojdeg6qljkqdbyh&dn=Caindo%20na%20Real.2023.1080p.WEB-DL.x264.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"bwc9Xdbrls0"
+},
+{
+  "tmdb_id":890338,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/890338"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/890338"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:m3ujxesfqqigvbaipl3z5gg5bxr4pahr&dn=Fragmentada.2023.1080p.WEB-DL.x264.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"1vqyfkFMkos"
+},
+{
+  "tmdb_id":1503762,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1503762"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1503762"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:szhoie6k22q7l5trk6llp3nsvk7f3rce&dn=Raz%C3%A3o%20e%20Sensibilidade.2026.1080p.WEB-DL.DUAL.5.1&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"OFLyW0lxFU0"
+},
+{
+  "tmdb_id":1136387,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1136387"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1136387"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:6oz7ndaveosr2n5j6z5vmuw6mdquhsp5&dn=Else.2025.1080p.WEB-DL.x264.DUAL.5.1&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"HG86sSb6XFE"
+},
+{
+  "tmdb_id":1080873,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1080873"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1080873"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:bgzmeka6f3ptge5acfbfweilggapklqd&dn=A.Promessa.2023.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"9ySCb3sjbBU"
+},
+{
+  "tmdb_id":1473332,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1473332"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1473332"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:j6ci6okwcfvknaf4ra6h6ruvz3ajz3ct&dn=Ningu%C3%A9m%20Vai%20Te%20Ouvir%20Gritar.2025.1080p.WEB-DL.x264.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"yB5sJPeC35w"
+},
+{
+  "tmdb_id":1109402,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1109402"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1109402"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:4w3ptxiitlfzkhbfsu3zm4evpnwdt7cs&dn=Corpo%20e%20Desejo.2023.1080p.WEB-DL.x264.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"tiucyDFhEFo"
+},
+{
+  "tmdb_id":1028549,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1028549"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1028549"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:c0c95ed655abf8c013b7a4d2a9659f9e0cb8cd30&dn=Um.natal.para.Recomeçar.2022.1080p.WEB-DL.DUAL.2.0&tr=udp://tracker.publictracker.xyz:6969/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.qu.ax:6969/announce&tr=udp://tracker.peerfect.org:6969/announce&tr=http://tracker.opentrackr.org:1337/announce&tr=udp://tracker.opentrackr.com:6969/announce&tr=udp://tracker.ilibr.org:6969/announce&tr=udp://tracker.farted.net:6969/announce&tr=udp://tracker.dler.org:6969/announce&tr=udp://opentor.net:6969&tr=udp://tracker.bittor.pw:1337/announce&tr=udp://tracker.auctor.tv:6969/announce&tr=udp://tracker.0x7c0.com:6969/announce&tr=udp://tracker-udp.gbitt.info:80/announce&tr=udp://torrentclub.online:54123/announce&tr=udp://torrentclub.online:1984/announce&tr=udp://t.overflow.biz:6969/announce&tr=udp://retracker01-msk-virt.corbina.net:80/announce&tr=udp://open.stealth.si:80/announce&tr=udp://mail.segso.net:6969/announce&tr=http://bt1.archive.org:6969/announce&tr=http://bt2.archive.org:6969/announce"}
+  ],
+  "youtube":"ItmaXzpuSYQ"
+},
+{
+  "tmdb_id":967874,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/967874"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/967874"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:g6wvgp63sxlgt54uqdgfg7rmxkucyesc&dn=Her%C3%B3i%20de%20Sangue.2023.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"Vb_HUTRsvso"
+},
+{
+  "tmdb_id":1115611,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1115611"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1115611"},
+    {"name":"1080p Dual Áudio","magnet":"magnet:?xt=urn:btih:lu7okpcnocqde647jb7nbukknyo7cbob&dn=O.Futuro.2023.1080p.WEB-DL.DUAL.2.0&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ],
+  "youtube":"dJJiv_4Gx70"
+},
+{
+  "tmdb_id":1836759,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1836759"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1836759"},
+    {"name":"TORRENT","magnet":"magnet:?xt=urn:btih:9d75577eb74360bd7ede6ea5cd610f626a3c5814&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.trackerfix.com%3A83%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Feddie4.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Fglotorrents.pw%3A6969%2Fannounce&tr=udp%3A%2F%2Ftorrent.gresille.org%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.ch%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.btzoo.eu%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.birkenwald.de%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.vraphim.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fu4.trakx.crim.ist%3A1337%2Fanunciar&tr=udp%3A%2F%2Fu6.trakx.crim.ist%3A1337%2Fannounce&tr=https%3A%2F%2Ftrackers.mlsub.net%3A443%2Fannounce&tr=udp%3A%2F%2Fp2p.publictracker.xyz%3A6969%2Fanunciar&tr=udp%3A%2F%2Fttk2.nbaonlineservice.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fanunciar&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fanunciar&tr=udp%3A%2F%2Fr.l5.ca%3A6969%2Fanunciar"}
+  ]
+},
+{
+  "tmdb_id":444428,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/444428"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/444428"},
+    {"name":"720p","magnet":"magnet:?xt=urn:btih:700B7080A5916E63DAE923501B4251DF521FC11D&dn=Radiance.%5BHikari%5D.2017.720p.BRRip.x264.AC3.HORiZON-ArtSubs&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce"},
+    {"name":"1080p","magnet":"magnet:?xt=urn:btih:e921e29d12e9ea4072d67f8aa4dedc7fff308d2a&dn=%E5%85%89.Radiance.2017.1080p.BluRay.x264.CHS-BTBT4K"}
+  ],
+  "youtube":"rojTDGwMcOY"
+},
+{
+  "tmdb_id":22256,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/22256"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/22256"},
+    {"name":"TORRENT","magnet":"magnet:?xt=urn:btih:9536e294208a27f5b65fd84719815b8c21f6943a&dn=COMANDO.TO%20-%20Prova%20de%20Fogo%201997%20DVDRip&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2fglotorrents.pw%3a6969%2fannounce&tr=udp%3a%2f%2ftracker4.piratux.com%3a6969%2fannounce&tr=udp%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=http%3a%2f%2ft2.pow7.com%2fannounce&tr=udp%3a%2f%2ftracker.yify-torrents.com%3a80%2fannounce&tr=http%3a%2f%2fwww.h33t.com%3a3310%2fannounce&tr=http%3a%2f%2fexodus.desync.com%2fannounce&tr=http%3a%2f%2ftracker.coppersurfer.tk%3a6969%2fannounce&tr=http%3a%2f%2fbt.careland.com.cn%3a6969%2fannounce&tr=http%3a%2f%2fexodus.desync.com%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.istole.it%3a80%2fannounce&tr=http%3a%2f%2ftracker.blazing.de%2fannounce&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=http%3a%2f%2ftracker.yify-torrents.com%2fannounce&tr=udp%3a%2f%2ftracker.prq.to%2fannounce&tr=udp%3a%2f%2ftracker.1337x.org%3a80%2fannounce&tr=udp%3a%2f%2f9.rarbg.com%3a2740%2fannounce&tr=udp%3a%2f%2ftracker.ex.ua%3a80%2fannounce&tr=udp%3a%2f%2fipv4.tracker.harry.lu%3a80%2fannounce&tr=udp%3a%2f%2f12.rarbg.me%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=udp%3a%2f%2f11.rarbg.com%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce&tr=udp%3a%2f%2ffr33dom.h33t.com%3a3310%2fannounce&tr=udp%3a%2f%2fpublic.popcorn-tracker.org%3a6969%2fannounce"}
+  ],
+  "youtube":"e2MpP3M9oCk"
+},
+{
+  "tmdb_id":1838887,
+  "type":"movie",
+  "added_at":"2026-11-29",
+  "sources":[
+    {"name":"PLAYER 1","embed":"https://mgeb.lat/embed/1838887"},
+    {"name":"PLAYER 2","embed":"https://myembed.biz/filme/1838887"},
+    {"name":"1080p","magnet":"magnet:?xt=urn:btih:E8644DA3B7CB46805A85CC545EED8598F072BF30&dn=Paradise.2016.1080p.WEB-DL.Rus.HDCLUB.mkv&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"}
+  ]
+},
+{
   "tmdb_id":919131,
   "type":"movie",
   "added_at":"2026-11-24",
