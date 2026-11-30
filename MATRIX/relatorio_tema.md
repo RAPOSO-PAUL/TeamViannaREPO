@@ -1,17 +1,17 @@
 # Relatório da aba temática
 
-Rodada de 29/11/2026 13:21 (Brasília).
+Rodada de 30/11/2026 16:59 (Brasília).
 
 Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 
 ## NATAL
 
 - Datas: 10-21 a 01-06 · ativo: True
-- **535 filmes** e **5 séries**
+- **537 filmes** e **5 séries**
 - Animação: 62 filmes, 1 séries
 - Família: 123 filmes, 1 séries
 - Clássicos: 9 filmes, 0 séries
-- Romances: 212 filmes, 0 séries
+- Romances: 214 filmes, 0 séries
 
 ### Filmes
 
@@ -163,6 +163,7 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `744929` A Titia Noel — "noel" no nome
 - `744936` O Melhor Presente de Natal — "natal" no nome
 - `744937` Edição de Natal — "natal" no nome
+- `744940` Um Desastre Natalino Inesquecível — "natalino" no nome
 - `744941` Querido Natal — "natal" no nome
 - `744948` Natal Para Sempre — "natal" no nome
 - `746032` O Natal dos Darlingtons — "natal" no nome
@@ -253,6 +254,7 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `1028539` Um Reencontro Natalino — "natalino" no nome
 - `1028541` Três Babás Para o Natal — "natal" no nome
 - `1028547` A Noite Antes do Natal — "natal" no nome
+- `1028549` Um Natal para Recomeçar — "natal" no nome
 - `1028550` #Natal — "natal" no nome
 - `1028552` A Catástrofe do Biscoito de Natal — "natal" no nome
 - `1028556` Natal Entre Vizinhos — "natal" no nome
@@ -413,8 +415,6 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `454467` Noelle — palavra-chave "christmas"
 - `460793` Olaf em uma Nova Aventura Congelante de Frozen — palavra-chave "christmas"
 - `461928` Anna e o Apocalipse — palavra-chave "christmas"
-- `474764` O Chalé — palavra-chave "christmas"
-- `477654` Museu — palavra-chave "christmas"
 
 ### Séries
 
@@ -622,7 +622,7 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `25750` Colheita Maldita 4: O Encontro — palavra-chave "halloween"
 - `25751` Colheita Maldita 5: Campos do Terror — palavra-chave "halloween"
 - `25752` Colheita Maldita 666: Isaac Está de Volta — palavra-chave "halloween"
-- `25754` A Colheita Maldita — palavra-chave "halloween"
+- `25754` Colheita Maldita — palavra-chave "halloween"
 - `26515` Sangue Demoníaco — palavra-chave "halloween"
 - `26953` O Mestre dos Brinquedos — palavra-chave "halloween"
 - `32685` Ernest: O Bobo e A Fera — palavra-chave "halloween"

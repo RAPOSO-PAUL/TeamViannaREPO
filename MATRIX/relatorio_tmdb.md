@@ -1,9 +1,9 @@
 # Relatório do TMDB
 
-Rodada de 29/11/2026 13:01 (Brasília).
+Rodada de 30/11/2026 16:59 (Brasília).
 
-- Catálogo: 18122 filmes e 1329 séries
-- Consultados nesta rodada: 1395 (0 novos)
+- Catálogo: 18155 filmes e 1329 séries
+- Consultados nesta rodada: 1428 (33 novos)
 - Removidos (saíram do catálogo): 0
 - Falhas (o robô tenta de novo depois): 0
 
@@ -21,6 +21,7 @@ Confira o `tmdb_id` destes no catálogo.
 - movie `1771512` — https://www.themoviedb.org/movie/1771512
 - movie `1792912` — https://www.themoviedb.org/movie/1792912
 - movie `1825836` — https://www.themoviedb.org/movie/1825836
+- movie `1836759` — https://www.themoviedb.org/movie/1836759
 
 ## Sem capa no TMDB
 
@@ -78,6 +79,7 @@ Confira o `tmdb_id` destes no catálogo.
 - movie `1798468` The Last Man on Earth
 - movie `1826536` Gravity Falls: Weirdmageddon
 - movie `1831498` Animaniacs
+- movie `1838887` Paraíso
 - tv `9923` Miracle Workers
 - tv `120623` Save the Leftovers
 - tv `245712` True Detectives
