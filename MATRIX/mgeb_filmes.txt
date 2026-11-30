@@ -1,4 +1,4 @@
-#gerado	1795971556627
+#gerado	1795998383682
 1780407	117486	m3u8	Snoopy Apresenta: 12 Dias do Beagle	
 1595124	117446	m3u8	Tipo Irmãs	
 1716604	117420	m3u8	A Família Radical em Clima de Natal	
