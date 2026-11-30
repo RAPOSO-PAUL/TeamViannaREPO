@@ -1,4 +1,4 @@
-#gerado	1795998383682
+#gerado	1796039379402
 1780407	117486	m3u8	Snoopy Apresenta: 12 Dias do Beagle	
 1595124	117446	m3u8	Tipo Irmãs	
 1716604	117420	m3u8	A Família Radical em Clima de Natal	
@@ -1118,7 +1118,6 @@
 362343	2678	m3u8	Trenk, O Cavaleiro Trapalhão	
 122214	2648	m3u8	A Princesa e o Robô	
 496450	2646	mp4	Miraculous: As Aventuras de Ladybug - O Filme	
-243656	2637	m3u8	Brichos 2: A Floresta é Nossa	
 10494	2617	m3u8	Perfect Blue	
 9928	2612	m3u8	Robôs	
 1295026	2461	m3u8	A Corrida dos 100 Metros	
@@ -12988,7 +12987,6 @@
 3558	15384	mp4	Garota, Interrompida	
 1426451	15375	m3u8	Risa e o Telefone do Vento	
 1376043	15346	m3u8	Mata	
-4552	15328	m3u8	Duas Irmãs	
 274479	15322	mp4	Joy: O Nome do Sucesso	
 400050	15305	mp4	Um Clássico, Dois em Casa, Nenhum Jogo Fora	
 1291659	15296	mp4	O Mago do Kremlin	
@@ -14187,7 +14185,6 @@
 1271220	2636	m3u8	Nó	
 1156593	2624	m3u8	Sua Culpa	
 1010581	2623	mp4	Minha Culpa	
-414770	2618	m3u8	Antipornô	
 1632	2605	m3u8	Mississipi em Chamas	
 525102	2556	m3u8	Girl Lost - A Garota de Programa	
 491472	2534	m3u8	No Portal da Eternidade	
@@ -19790,6 +19787,7 @@
 1193501	89	mp4	O Som da Morte	
 1473666	87	m3u8	Kombucha	
 1198994	72	mp4	Socorro!	
+112631	117701	m3u8	Daniel & Ana	
 360339	117580	m3u8	Eden Lutar ou Morrer	
 1543469	117421	m3u8	No Coração de Nashville	
 138632	116892	mp4	Até Que a Morte os Separe	
