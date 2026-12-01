@@ -1,4 +1,4 @@
-#gerado	1796039379402
+#gerado	1796092230978
 1780407	117486	m3u8	Snoopy Apresenta: 12 Dias do Beagle	
 1595124	117446	m3u8	Tipo Irmãs	
 1716604	117420	m3u8	A Família Radical em Clima de Natal	
@@ -99,7 +99,7 @@
 466876	103799	mp4	Duda e os Gnomos	
 25472	103786	m3u8	Feliz Natal Madagascar	
 364111	103763	mp4	O Hino do Coração	
-1284004	103761	mp4	Que a Força Materna Esteja com Você	
+1284004	103761	m3u8	Que a Força Materna Esteja com Você	
 339877	103728	mp4	Com Amor, Van Gogh	
 22752	103725	mp4	O Dragão Relutante	
 53565	103724	mp4	O Vapor Willie	
@@ -754,7 +754,7 @@
 1128604	39373	mp4	Snoopy Apresenta: A Inigualável Marcie	
 11802	39338	m3u8	Space Chimps - Micos no Espaço	
 9023	39328	mp4	Spirit: O Corcel Indomável	
-728754	39321	mp4	STAND BY ME Doraemon 2	
+728754	39321	m3u8	STAND BY ME Doraemon 2	
 44683	39154	mp4	Tinker Bell e o Resgate da Fada	
 666243	39152	mp4	The Witcher: Lenda do Lobo	
 13179	39148	m3u8	Tinker Bell: Uma Aventura no Mundo das Fadas	
@@ -1495,7 +1495,7 @@
 5689	90690	mp4	A Lagoa Azul	
 589756	90681	mp4	Senhor do Vento	
 1735	90671	m3u8	A Múmia - Tumba do Imperador Dragão	
-8856	90668	mp4	Karatê Kid 2: A Hora da Verdade Continua	
+8856	90668	m3u8	Karatê Kid 2: A Hora da Verdade Continua	
 44912	90655	mp4	Lanterna Verde	
 101299	90653	m3u8	Jogos Vorazes: Em Chamas	
 87	90624	m3u8	Indiana Jones e o Templo da Perdição	
@@ -3282,8 +3282,6 @@
 1584215	29628	mp4	Projeto Internato	
 1288341	29626	m3u8	Sete Atiradores	
 1288445	29623	m3u8	Código: Vingança	
-100192	29617	m3u8	Ameaça sem Controle	
-9873	29484	m3u8	FX - Assassinato sem Morte	
 1582770	29396	mp4	Dhurandhar: A Vingança	
 1338972	29269	mp4	Armadilha Mortal	
 454639	15380	m3u8	Mestres do Universo	
@@ -4238,7 +4236,7 @@
 458576	1387	mp4	Monster Hunter	
 460465	1361	mp4	Mortal Kombat	
 634528	1351	mp4	Na Mira do Perigo	
-497698	1342	mp4	Viúva Negra	
+497698	1342	m3u8	Viúva Negra	
 168259	1333	m3u8	Velozes & Furiosos 7	
 345887	1329	mp4	O Protetor 2	
 1106289	1328	m3u8	A Última Missão	
@@ -4320,7 +4318,7 @@
 13811	820	mp4	Presságio	
 10975	819	mp4	Operação Condor: Um Kickboxer Muito Louco	
 241554	815	mp4	Noite Sem Fim	
-9693	806	mp4	Filhos da Esperança	
+9693	806	m3u8	Filhos da Esperança	
 650272	794	m3u8	Acima da Lei	
 9624	789	mp4	Em Terreno Selvagem	
 1077782	787	mp4	O Mestre do Crime	
@@ -4700,7 +4698,7 @@
 1071339	2841	m3u8	Cinderela no Caribe	
 893222	2833	m3u8	De Férias para o Amor	
 962589	2700	mp4	Natal no Lago	
-1069717	2334	m3u8	O Conselheiro do Amor	
+1069717	2334	mp4	O Conselheiro do Amor	
 1268781	2330	m3u8	O Amor Não se Ensina	
 1175697	2197	m3u8	De Volta ao Meu Coração	
 1618949	1955	m3u8	Sonho de Arrocha	
@@ -4889,7 +4887,7 @@
 11933	104623	mp4	Nada Além de Problemas	
 333385	104622	m3u8	O Cara Certo	
 14922	104620	m3u8	Finais Felizes	
-14629	104619	mp4	Sabor da Paixão	
+14629	104619	m3u8	Sabor da Paixão	
 8220	104617	mp4	Maus Hábitos	
 11939	104616	m3u8	Um Dia nas Corridas	
 704	104609	m3u8	Os Reis do Ié-Ié-Ié	
@@ -4927,7 +4925,7 @@
 9849	104481	mp4	Meu Marciano Favorito	
 290762	104478	m3u8	Já Estou Com Saudades	
 17097	104477	m3u8	Depois do Sexo	
-228108	104472	mp4	A Estrada Interior	
+228108	104472	m3u8	A Estrada Interior	
 18835	104470	m3u8	Uma Escola Muito Especial, Para Garotas	
 1126844	104466	m3u8	As Semanas Mágicas	
 38843	104461	mp4	Ramona e Beezus	
@@ -6916,7 +6914,6 @@
 972232	15347	m3u8	K-Pops!	
 1440050	15340	m3u8	Pai em Tempo Integral	
 1362786	15295	m3u8	Velhos Bandidos	
-593273	15294	m3u8	Loucos Por Ela	
 6488	15289	mp4	Aracnofobia	
 455656	15278	mp4	#Alto Realidade	
 173185	15230	m3u8	20 Anos + Jovem	
@@ -7727,7 +7724,7 @@
 8386	2709	m3u8	Dois Doidões em Harvard	
 243451	2699	m3u8	Copa de Elite	
 1301421	2696	m3u8	As Ovelhas Detetives	
-780087	2644	mp4	Murilo Couto: 2020	
+780087	2644	m3u8	Murilo Couto: 2020	
 13805	2625	m3u8	Super-Heróis: A Liga da Injustiça	
 937278	2604	m3u8	O Pior Vizinho do Mundo	
 1089979	2602	m3u8	Um Simples Favor	
@@ -9776,7 +9773,7 @@
 662714	2795	m3u8	Marinheiro das Montanhas	
 747002	2692	m3u8	Ana. Sem Título	
 284065	2649	m3u8	A Primeira Vez do Cinema Brasileiro	
-1637319	2643	mp4	Hannah Montana: Especial de 20° Aniversário	
+1637319	2643	m3u8	Hannah Montana: Especial de 20° Aniversário	
 1684244	2348	m3u8	Untold Reino Unido: A Vitória do Liverpool	
 1662317	2238	m3u8	Colisão: Acidente ou Homicídio?	
 1620034	2205	m3u8	Martin Short: Uma Vida de Comédia	
@@ -10072,7 +10069,7 @@
 231576	104627	m3u8	Lições em Família	
 36758	104625	mp4	Retratos de uma Mulher	
 13641	104606	mp4	Ligados pelo Crime	
-10629	104604	mp4	O Custo da Coragem	
+10629	104604	m3u8	O Custo da Coragem	
 52505	104594	m3u8	As Coisas Impossíveis do Amor	
 9528	104589	m3u8	O Violinista Que Veio do Mar	
 1653	104576	mp4	Diários de Motocicleta	
@@ -10393,7 +10390,7 @@
 6844	103299	mp4	Os Dez Mandamentos	
 333352	103296	mp4	Decisão de Risco	
 1791	103289	mp4	A Professora de Piano	
-11975	103286	mp4	O Homem Que Fazia Chover	
+11975	103286	m3u8	O Homem Que Fazia Chover	
 167073	103280	mp4	Brooklin: Um Amor Sem Fronteiras	
 301337	103278	mp4	Pequena Grande Vida	
 10734	103270	mp4	Alcatraz: Fuga Impossível	
@@ -12986,7 +12983,7 @@
 1339206	16104	mp4	A Invocação	
 3558	15384	mp4	Garota, Interrompida	
 1426451	15375	m3u8	Risa e o Telefone do Vento	
-1376043	15346	m3u8	Mata	
+4552	15328	m3u8	Duas Irmãs	
 274479	15322	mp4	Joy: O Nome do Sucesso	
 400050	15305	mp4	Um Clássico, Dois em Casa, Nenhum Jogo Fora	
 1291659	15296	mp4	O Mago do Kremlin	
@@ -14182,7 +14179,6 @@
 1008043	2679	m3u8	O Casal Duplicado	
 1014887	2662	m3u8	Culpa	
 71	2661	mp4	Billy Elliot	
-1271220	2636	m3u8	Nó	
 1156593	2624	m3u8	Sua Culpa	
 1010581	2623	mp4	Minha Culpa	
 1632	2605	m3u8	Mississipi em Chamas	
@@ -15509,6 +15505,7 @@
 1220802	2734	m3u8	Was Once a Hero	
 634524	2171	m3u8	Terra dos Bravos	
 648878	1195	m3u8	Eddington	
+8974	117699	m3u8	Guerra dos Mundos	
 1300968	117417	m3u8	Jogos Vorazes: Amanhecer na Colheita	
 1279941	113172	m3u8	Censor Addiction	
 1080959	113168	m3u8	Alien Storm	
@@ -15943,7 +15940,7 @@
 856273	5620	m3u8	O Último Garoto da Terra	
 791042	5544	m3u8	Levels	
 1324965	5505	m3u8	Maid Droid Origins	
-406759	5500	mp4	Moonfall: Ameaça Lunar	
+406759	5500	m3u8	Moonfall: Ameaça Lunar	
 931940	5444	m3u8	The Fix	
 1189205	5324	mp4	Mistério no Ártico	
 1370313	5281	m3u8	Our Man in L.A.	
@@ -16591,7 +16588,7 @@
 591275	2933	mp4	Rua do Medo: 1666 – Parte 3	
 9637	2854	mp4	Scooby-Doo: O Filme	
 1338359	2766	m3u8	A Sombra de Um Futuro	
-419835	2540	m3u8	A Casa Torta	
+419835	2540	mp4	A Casa Torta	
 360551	2280	m3u8	Os Sacerdotes	
 1188714	1928	m3u8	Ladrão que Rouba Ladrão	
 13183	1453	mp4	Watchmen: O Filme	
@@ -18594,7 +18591,6 @@
 42941	22481	m3u8	30 Dias de Noite 2: Dias Sombrios	
 639477	20744	mp4	Caçada Humana	
 10585	20004	m3u8	Brinquedo Assassino	
-158246	15383	m3u8	Melancholie der Engel	
 1281425	15373	m3u8	O Silêncio da Noite	
 1083381	15342	m3u8	Backrooms: Um Não-Lugar	
 503706	15302	mp4	A Maldição de Sharon Tate	
