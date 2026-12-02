@@ -1,4 +1,5 @@
-#gerado	1796165334826
+#gerado	1796247798988
+63645	117915	mp4	Agent X	
 37585	117548	mp4	Kenichi: O Discípulo Mais Forte	
 139348	117458	mp4	A Bíblia	
 67335	117434	mp4	Sin senos sí hay paraíso	
@@ -392,7 +393,16 @@
 133748	745	mp4	Twisted Metal	
 44217	613	mp4	Vikings	
 106379	301	mp4	Fallout	
-121920	117722	mp4	Fresh beat Band of spies	
+65439	117929	mp4	Big Order	
+72635	117928	mp4	Knight's & Magic	
+72505	117927	mp4	In Another World With My Smartphone	
+80464	117926	mp4	Holmes of Kyoto	
+71000	117924	mp4	Tsugumomo	
+80628	117923	mp4	Yume Oukoku to Nemureru 100 Nin no Ouji-sama	
+80562	117922	mp4	Sete Sentidos da Re-União	
+68394	117842	mp4	Em Busca de Watership Down	
+326247	117736	mp4	Fool Night	
+231801	117735	mp4	GET JIRO	
 35138	117552	mp4	Hetalia Axis Powers	
 112895	117545	mp4	Abciee Shuugyou Nikki	
 207521	117543	mp4	Doce Reencarnação	
@@ -664,9 +674,6 @@
 228721	65302	mp4	RoboGobo	
 16097	65299	mp4	Viewtiful Joe	
 139512	64635	mp4	Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs	
-121536	64626	mp4	タイトロープ	
-314561	64612	mp4	Perfect Addiction	
-315816	64610	mp4	Marika-chan no Koukando wa Bukkowareteiru	
 61425	64595	mp4	CROSS ANGE Rondo of Angel and Dragon	
 115109	64416	mp4	Hataraki Man	
 936	55047	mp4	Super Amigos	
@@ -1432,6 +1439,13 @@
 258901	477	mp4	SANDA	
 440023	95557	mp4	Policial de Aço Jiban - O Filme	
 858717	96260	mp4	Harry e Meghan: Escapando do Palácio	
+80713	117925	mp4	Um Chute no Meu Diabo!	
+79005	117895	mp4	Dietland	
+77485	117893	mp4	The Last O.G.	
+71739	117875	mp4	Ghosted	
+66556	117808	mp4	Wrecked	
+79356	117806	mp4	Tuca & Bertie	
+1712	117802	mp4	Os Monstros	
 275204	117504	mp4	Dhindora	
 288120	117456	mp4	O Jogo de Viena	
 336243	117429	mp4	ChiaroScuro	
@@ -1688,12 +1702,10 @@
 121399	64645	mp4	Chapa Quente	
 66699	64644	mp4	Totalmente Sem Noção Demais	
 282954	64638	mp4	Riquísimos... Por Cierto	
-4327	64630	mp4	Mr. Bean	
 2235	64628	mp4	A Turma do Pateta	
 2291	64618	mp4	Gênio do Barulho	
 45041	64615	mp4	Brava Gente	
 298610	64613	mp4	Assustadoramente Apaixonados	
-285992	64611	mp4	โซ่รักอัคนี	
 254528	55097	mp4	O Falcão do Golfe	
 158251	54639	mp4	Amor e Intrigas	
 283609	54224	mp4	Super Subbu	
@@ -2336,6 +2348,7 @@
 279601	482	mp4	Homem X Bebê	
 285770	462	mp4	Desprazer em Te Conhecer	
 225647	290	mp4	Boots	
+67993	117821	mp4	Chicago Justice: A Serviço da Lei	
 303552	117499	mp4	대리수능	
 332839	117454	mp4	A Lei dos Monstros	
 300523	117449	mp4	Estrada das Lágrimas	
@@ -2840,7 +2853,8 @@
 291339	261	mp4	Memória de um Assassino	
 206828	198	mp4	DTF St. Louis	
 213306	132	mp4	Detetive Alex Cross	
-335251	117697	mp4	Os Segelström: A Arte da Enganação	
+94813	117797	mp4	O Monstro ao Lado	
+70508	117796	mp4	Cinco que Voltaram	
 340784	117426	mp4	Quebra-Cabeça Mortal	
 111726	105673	mp4	Move	
 107904	105663	mp4	Linha de Tensão	
@@ -3158,18 +3172,15 @@
 331616	75733	mp4	A Morte da Esposa do Pastor	
 227144	65990	mp4	Operação Fronteira: Estados Unidos	
 328735	65543	mp4	Os Assassinatos de Idaho: Pesadelo Universitário	
-120040	65356	mp4	Nevenka Quebrando o Silêncio	
 327760	65325	mp4	Anos 90: A Explosão do Pagode	
 277640	65323	mp4	Pompeia: Além do Tempo com Tom Hiddleston	
 19538	65281	mp4	Fantástico	
 102905	65262	mp4	História: Direto ao Assunto	
-325622	64609	mp4	Aula de Assassinato	
 304258	60516	mp4	Maguila - Prefiro Ficar Louco a Morrer de Fome	
 1749	55013	mp4	O Segredo das Coisas	
 230466	55008	mp4	Maravilhas Sombrias	
 52918	51485	mp4	Irmãos de Guerra	
 317068	49561	mp4	Andar na Pedra: A História do Raimundos	
-316790	49556	mp4	A Promotora	
 224785	36984	mp4	Israel - Nos Passos de Jesus	
 118101	36357	mp4	Hackers	
 87216	36345	mp4	Losers	
@@ -3827,7 +3838,12 @@
 299789	1090	mp4	História do Fascismo	
 93698	861	mp4	Argentina Selvagem	
 303191	771	mp4	Caçador de Marajás	
-231100	117698	mp4	Amor Sem Limites	
+4613	117930	mp4	Band of Brothers	
+67894	117900	mp4	Nobel - Peace at Any Cost	
+75506	117877	mp4	Here and Now	
+73314	117819	mp4	Borderliner	
+87856	117809	mp4	Eu Conheci Jesus	
+82094	117803	mp4	Jogo de Espiões	
 287450	117612	mp4	Segurança Nacional	
 88024	117567	mp4	Cruel Istambul	
 243761	117503	mp4	A Parceira Ideal	
@@ -4364,23 +4380,19 @@
 94536	65261	mp4	Hernán - O Grande Conquistador Espanhol	
 299188	65095	mp4	Jogada de Risco	
 318555	65025	mp4	Loquinha	
-228156	65023	mp4	アオハライド	
 58464	64662	mp4	Um Só Coração	
 221172	64657	mp4	Partido Alto	
 42975	64654	mp4	Pecado Capital	
 41057	64651	mp4	A Muralha	
-85710	64647	mp4	A Mulher do Prefeito	
 76993	64646	mp4	Sexo e as Negas	
 314587	64643	mp4	Mi rival	
 310198	64642	mp4	Hermanas, un amor compartido	
-322338	64640	mp4	Nunca Fuimos Nada	
 315051	64639	mp4	Polen	
 249972	64631	mp4	Blossom	
 6866	64625	mp4	眠れる森	
 310070	64622	mp4	Maria, a Caprichosa	
 39315	64621	mp4	Yo amo a Paquita Gallego	
 4319	64620	mp4	Geração do Amor	
-11356	64617	mp4	별은 내 가슴에	
 284828	64608	mp4	Duang com Você	
 90517	62190	mp4	Amor Secreto	
 91907	57387	mp4	Pico da Neblina	
@@ -4400,7 +4412,6 @@
 78655	54628	mp4	Os Maias	
 158238	54626	mp4	Luz do Sol	
 158229	54622	mp4	Vidas em Jogo	
-86149	54621	mp4	Flor do Caribe	
 286709	54272	mp4	Os Westies: Donos do Oeste	
 295558	54270	mp4	A Chave para o Coração da Fênix	
 300727	54269	mp4	The Apartment Job	
@@ -4993,7 +5004,6 @@
 74802	9884	mp4	Deadwind	
 71738	9874	mp4	Orville: nave interestelar	
 81357	9869	mp4	Disque Amiga para Matar	
-32708	9868	mp4	Prova do Crime	
 61427	9867	mp4	Kingdom: Decisão Dividida	
 84647	9859	mp4	The Society	
 86365	9854	mp4	The Red Line: Vidas Cruzadas	
@@ -6043,7 +6053,6 @@
 120734	18331	mp4	Just Beyond	
 71128	10163	mp4	A Família Hunter	
 49009	10036	mp4	Os Goldbergs	
-62290	10019	mp4	Thunderbirds Are Go!	
 71764	10003	mp4	Splitting Up Together	
 1996	9803	mp4	Os Flintstones	
 72462	9795	mp4	Zoe e Raven	
@@ -6574,7 +6583,6 @@
 294141	76160	mp4	Os Escolhidos à Prova De Tudo Com Bear Grylls	
 82357	71634	mp4	Midas do Ferro-Velho	
 322785	65685	mp4	A Batalha dos 100 Cozinheiros	
-284416	64641	mp4	Irmãos Sem-Noção	
 106322	64627	mp4	Crescidinhos	
 65854	54941	mp4	60 Dias Infiltrados na Prisão	
 52910	54268	mp4	Law of the Jungle	
@@ -6988,6 +6996,8 @@
 249522	307	mp4	Beast Games	
 19653	137	mp4	Big Brother Brasil	
 307913	35	mp4	Canadá Shore	
+68001	117855	mp4	Powerless	
+83135	117795	mp4	Além da Imaginação	
 171802	117594	mp4	Blade Runner 2099	
 9899	105654	mp4	Saving Grace	
 289411	102478	mp4	LEGO Star Wars: Reconstruindo a Galáxia – Pedaços do Passado	
@@ -7528,7 +7538,6 @@
 289996	203	mp4	Três Graças	
 301174	178	mp4	Coração Acelerado	
 46151	46	mp4	Êta Mundo Melhor!	
-17107	117708	mp4	Domingão do Faustão	
 9275	99899	mp4	Πρωινός Καφές	
 158532	99626	mp4	Clique	
 30072	99606	mp4	The Fix	
