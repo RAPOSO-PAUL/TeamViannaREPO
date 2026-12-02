@@ -5,6 +5,7 @@
 #   https://github.com/RAPOSO-PAUL/TeamViannaREPO/releases/download/pronto/pronto.json
 # O app baixa o pronto (1 arquivo) e so confere o pronto.json para saber se
 # mudou — em vez de montar tudo e conferir ~1.270 arquivos em cada aparelho.
+# (fase 2) O pronto.json tambem traz o EM ALTA do TMDB e as GRANDES ESTRELAS.
 # Sem mudanca = nao publica nada. Na duvida (JSON quebrado, catalogo encolheu
 # demais) = nao publica, e o pronto anterior continua valendo.
 # Segredos: TMDB_TOKEN ou TMDB_KEY (os mesmos do robo das APIs).
@@ -62,7 +63,11 @@ jobs:
               --notes "Gerado sozinho pelo robô. Não apagar: o app CINE GO! abre o catálogo por aqui." \
               --prerelease
           fi
-          # o catalogo PRIMEIRO; o pronto.json (que aponta para ele) por ultimo
-          gh release upload pronto pronto_saida/catalogo_pronto.bin --clobber
+          # o catalogo PRIMEIRO (so quando ele mudou); o pronto.json (que aponta
+          # para ele) por ultimo. So mudou o em alta/estrelas: so o pronto.json.
+          if [ -f pronto_saida/MUDOU_BIN ]; then
+            gh release upload pronto pronto_saida/catalogo_pronto.bin --clobber
+            echo "catálogo publicado: $(du -h pronto_saida/catalogo_pronto.bin | cut -f1)"
+          fi
           gh release upload pronto pronto_saida/pronto.json --clobber
-          echo "publicado: $(du -h pronto_saida/catalogo_pronto.bin | cut -f1)"
+          echo "pronto.json publicado"

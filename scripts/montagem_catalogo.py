@@ -715,6 +715,9 @@ class Montagem:
         self.poster = PosterEmAlta()
         self.endereco_metadados = None
         self.erros = []
+        # (fase 2) o atores.json das GRANDES ESTRELAS (Estrelas.definirFonte: o primeiro que aparecer)
+        self.fonte_estrelas = None
+        self.base_estrelas = None
 
     # ---- carregar ----
     def carregar(self):
@@ -783,6 +786,17 @@ class Montagem:
                 self.guardar(no, dica_serie, base)
                 return
             self.ler_config(no, base)
+            # Estrelas.definirFonte(no.opt("atores") ?: no.opt("estrelas") ?: no.opt("grandes_estrelas"), base)
+            if self.fonte_estrelas is None:
+                v = no.get("atores")
+                if v is None:
+                    v = no.get("estrelas")
+                if v is None:
+                    v = no.get("grandes_estrelas")
+                if isinstance(v, str) and v.strip():
+                    self.fonte_estrelas, self.base_estrelas = v.strip(), base
+                elif isinstance(v, (dict, list)):
+                    self.fonte_estrelas, self.base_estrelas = v, base
             for chave in list(no.keys()):
                 cl = lower(chave)
                 if cl == "streamings":

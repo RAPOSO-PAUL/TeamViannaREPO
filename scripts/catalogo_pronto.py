@@ -14,6 +14,13 @@ vez, e publica o catalogo PRONTO:
                        anota ao montar (novelas, capas da aba tematica,
                        poster em alta).
 
+FASE 2 (no pronto.json, sem mexer no catalogo):
+  • EM ALTA da semana e de hoje (TMDB trending), para os destaques: o app
+    nao pergunta mais ao TMDB a cada abertura;
+  • GRANDES ESTRELAS: onde cada pessoa do atores.json atuou (so o que existe
+    no catalogo) e a foto — o app nao pergunta mais pessoa por pessoa.
+  Mudou so isso (o catalogo nao)? Publica so o pronto.json (o .bin fica).
+
 A MONTAGEM e a do app, passo a passo (scripts/montagem_catalogo.py) —
 conferida titulo a titulo contra o codigo do proprio app: mesma lista,
 mesma ordem, mesmas fontes.
@@ -154,7 +161,10 @@ class Tmdb:
         return bool(self.token or self.chave)
 
     def pedir(self, tipo, tid):
-        url = "%s/%s/%d?append_to_response=watch/providers&language=pt-BR" % (API, tipo, tid)
+        return self.get("/%s/%d?append_to_response=watch/providers&language=pt-BR" % (tipo, tid))
+
+    def get(self, caminho):
+        url = API + caminho
         if self.chave and not self.token:
             url += "&api_key=" + self.chave
         cab = {"accept": "application/json", "User-Agent": "TVEminem/1.0"}
@@ -243,6 +253,118 @@ def completar_fichas(lista, arquivo_cache):
         log("aviso: não gravou o cache das fichas (%s)" % e)
     faltaram = sum(1 for t in lista if not t.tem_ficha and t.tmdb_id > 0)
     return usadas, novas, faltaram, api.pedidos
+
+
+# ---------------------------------------------------------------------------
+# FASE 2: EM ALTA (Tmdb.emAlta do app: 5 paginas, a ordem do TMDB)
+# ---------------------------------------------------------------------------
+def em_alta(api):
+    saida = {}
+    for tipo in ("movie", "tv"):
+        saida[tipo] = {}
+        for janela in ("week", "day"):
+            ids, vistos = [], set()
+            for p in range(1, 6):
+                d = api.get("/trending/%s/%s?page=%d&language=pt-BR" % (tipo, janela, p))
+                if not d or d.get("__404"):
+                    break
+                for r in d.get("results") or []:
+                    i = r.get("id") if isinstance(r, dict) else None
+                    if isinstance(i, int) and i > 0 and i not in vistos:
+                        vistos.add(i)
+                        ids.append(i)
+                if p >= (d.get("total_pages") or 1):
+                    break
+            if not ids:
+                return None          # TMDB sem resposta: o app pergunta, como antes
+            saida[tipo][janela] = ids
+    saida["gerado"] = int(time.time())
+    return saida
+
+
+# ---------------------------------------------------------------------------
+# FASE 2: GRANDES ESTRELAS (Estrelas.interpretar + Tmdb.atuacoes do app)
+# ---------------------------------------------------------------------------
+def _pessoas_do_atores(bruto):
+    """os numeros das pessoas do atores.json (a mesma leitura do app)"""
+    if isinstance(bruto, list):
+        arr = bruto
+    elif isinstance(bruto, dict):
+        arr = None
+        for k in ("atores", "estrelas", "grandes_estrelas", "actors"):
+            if isinstance(bruto.get(k), list):
+                arr = bruto[k]
+                break
+    else:
+        arr = None
+    pessoas = []
+    for o in arr or []:
+        if not isinstance(o, dict):
+            continue
+        if M.texto(o, "nome", "name") is None:
+            continue
+        p = M.opt_int(o, "tmdb_id", M.opt_int(o, "tmdb", M.opt_int(o, "pessoa", M.opt_int(o, "id", 0))))
+        if p > 0 and p not in pessoas:
+            pessoas.append(p)
+    return pessoas
+
+
+def estrelas(api, mo, lista, arquivo_cache):
+    if mo.fonte_estrelas is None:
+        return None
+    f = mo.fonte_estrelas
+    if isinstance(f, str):
+        url = M.resolver(mo.base_estrelas or "", f) or f
+        try:
+            corpo, _ = P.baixar(url)
+            bruto = json.loads(corpo.decode("utf-8-sig", errors="replace"))
+        except Exception as e:
+            log("aviso: atores.json não lido (%s)" % str(e)[:80])
+            return None
+    else:
+        bruto = f
+    pessoas = _pessoas_do_atores(bruto)
+    if not pessoas:
+        return None
+    try:
+        guardadas = json.load(open(arquivo_cache)) if os.path.exists(arquivo_cache) else {}
+    except Exception:
+        guardadas = {}
+    agora = int(time.time())
+    no_catalogo_f = {t.tmdb_id for t in lista if not t.serie and t.tmdb_id > 0}
+    no_catalogo_s = {t.tmdb_id for t in lista if t.serie and t.tmdb_id > 0}
+    saida = {}
+    for p in pessoas:
+        k = str(p)
+        g = guardadas.get(k)
+        if g is None or agora - g.get("t", 0) > 14 * 86400:
+            d = api.get("/person/%d?append_to_response=combined_credits&language=pt-BR" % p) if api.ligado else None
+            if d is not None and not d.get("__404"):
+                filmes, series = [], []
+                for c in ((d.get("combined_credits") or {}).get("cast") or []):
+                    i = c.get("id") if isinstance(c, dict) else None
+                    if not isinstance(i, int) or i <= 0:
+                        continue
+                    if c.get("media_type") == "movie":
+                        filmes.append(i)
+                    elif c.get("media_type") == "tv":
+                        series.append(i)
+                g = {"t": agora, "foto": d.get("profile_path") or None, "filmes": filmes, "series": series}
+                guardadas[k] = g
+        if g is None:
+            continue           # sem resposta: o app pergunta essa pessoa, como antes
+        saida[k] = {
+            "foto": g.get("foto"),
+            "filmes": sorted(set(i for i in g.get("filmes", []) if i in no_catalogo_f)),
+            "series": sorted(set(i for i in g.get("series", []) if i in no_catalogo_s)),
+        }
+    try:
+        tmp = arquivo_cache + ".tmp"
+        json.dump(guardadas, open(tmp, "w"), separators=(",", ":"))
+        os.replace(tmp, arquivo_cache)
+    except Exception:
+        pass
+    return saida
 
 
 # ---------------------------------------------------------------------------
@@ -376,8 +498,9 @@ def main():
     os.makedirs(a.saida, exist_ok=True)
     os.makedirs(os.path.dirname(a.cache) or ".", exist_ok=True)
     marca = os.path.join(a.saida, "MUDOU")
-    if os.path.exists(marca):
-        os.remove(marca)
+    for velho in (marca, os.path.join(a.saida, "MUDOU_BIN")):
+        if os.path.exists(velho):
+            os.remove(velho)
 
     t0 = time.time()
     # 1) os arquivos (o mesmo caminho do robo do pacote)
@@ -442,6 +565,14 @@ def main():
     log("títulos: %d | metadados: %d | fichas do robô: %d (%d novas, %d pedidos ao TMDB) | sem ficha: %d"
         % (len(lista), com_meta, usadas, novas, pedidos, faltaram))
 
+    # 4b) FASE 2: em alta e grandes estrelas (vao no pronto.json)
+    api = Tmdb()
+    alta = em_alta(api) if api.ligado else None
+    est = estrelas(api, mo, lista, os.path.join(os.path.dirname(a.cache) or ".", "estrelas.json"))
+    log("em alta: %s | grandes estrelas: %s" % (
+        "ok" if alta else "não (o app pergunta ao TMDB)",
+        "%d pessoas" % len(est) if est is not None else "não (o app pergunta ao TMDB)"))
+
     # 5) a trava do "encolheu demais"
     antes = pronto_anterior()
     if antes and not a.sempre:
@@ -468,17 +599,31 @@ def main():
         "novelas": novelas,
         "capas_do_tema": mo.capas.resultado(),
         "poster_em_alta": mo.poster.resultado(),
+        "em_alta": alta,
+        "estrelas": est,
     }
     log("catalogo_pronto.bin: %.1f MB · versão %s" % (len(dados) / 1e6, pronto["versao"]))
     if a.despejar:
         despejar(lista, a.despejar)
-    if antes and antes.get("sha256") == sha and antes.get("novelas") == novelas and \
-            antes.get("capas_do_tema") == pronto["capas_do_tema"] and \
-            antes.get("poster_em_alta") == pronto["poster_em_alta"] and not a.sempre:
+    def sem_hora(d):
+        d = dict(d or {})
+        d.pop("gerado", None)
+        if isinstance(d.get("em_alta"), dict):
+            d["em_alta"] = {k: v for k, v in d["em_alta"].items() if k != "gerado"}
+        return d
+    # o em alta igual mas com 3 h ou mais: republica (o app so usa o em alta "em dia")
+    alta_velha = bool(alta) and isinstance((antes or {}).get("em_alta"), dict) and \
+        time.time() - ((antes or {})["em_alta"].get("gerado") or 0) > 3 * 3600
+    if antes and sem_hora(antes) == sem_hora(pronto) and not alta_velha and not a.sempre:
         log("nada mudou desde o último pronto — não publica")
         return 0
-    with open(os.path.join(a.saida, "catalogo_pronto.bin"), "wb") as f:
-        f.write(dados)
+    bin_mudou = a.sempre or not antes or antes.get("sha256") != sha
+    if bin_mudou:
+        with open(os.path.join(a.saida, "catalogo_pronto.bin"), "wb") as f:
+            f.write(dados)
+        open(os.path.join(a.saida, "MUDOU_BIN"), "w").write(sha)
+    else:
+        log("o catálogo é o mesmo — publica só o pronto.json (em alta / estrelas)")
     with open(os.path.join(a.saida, "pronto.json"), "w") as f:
         json.dump(pronto, f, ensure_ascii=False, separators=(",", ":"))
     open(marca, "w").write(sha)
