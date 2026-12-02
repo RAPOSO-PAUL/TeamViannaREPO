@@ -1,0 +1,68 @@
+# ROBO DO CATALOGO PRONTO — ver scripts/catalogo_pronto.py
+# Monta o catalogo INTEIRO aqui (a mesma regra do app), com os metadados e as
+# fichas do TMDB que faltavam, e publica pronto no release "pronto":
+#   https://github.com/RAPOSO-PAUL/TeamViannaREPO/releases/download/pronto/catalogo_pronto.bin
+#   https://github.com/RAPOSO-PAUL/TeamViannaREPO/releases/download/pronto/pronto.json
+# O app baixa o pronto (1 arquivo) e so confere o pronto.json para saber se
+# mudou — em vez de montar tudo e conferir ~1.270 arquivos em cada aparelho.
+# Sem mudanca = nao publica nada. Na duvida (JSON quebrado, catalogo encolheu
+# demais) = nao publica, e o pronto anterior continua valendo.
+# Segredos: TMDB_TOKEN ou TMDB_KEY (os mesmos do robo das APIs).
+name: Catálogo pronto
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - "MATRIX/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalogo-pronto
+  cancel-in-progress: false
+
+jobs:
+  pronto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # as fichas do TMDB ja perguntadas (para nao perguntar de novo a cada hora)
+      - name: Fichas guardadas
+        uses: actions/cache@v4
+        with:
+          path: .robo_pronto
+          key: robo-pronto-${{ github.run_id }}
+          restore-keys: robo-pronto-
+
+      - name: Montar o catálogo pronto
+        timeout-minutes: 35
+        env:
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+        run: python scripts/catalogo_pronto.py --saida pronto_saida --cache .robo_pronto/fichas.json
+
+      - name: Publicar no release "pronto"
+        if: hashFiles('pronto_saida/MUDOU') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view pronto >/dev/null 2>&1; then
+            gh release create pronto --title "Catálogo pronto (robô)" \
+              --notes "Gerado sozinho pelo robô. Não apagar: o app CINE GO! abre o catálogo por aqui." \
+              --prerelease
+          fi
+          # o catalogo PRIMEIRO; o pronto.json (que aponta para ele) por ultimo
+          gh release upload pronto pronto_saida/catalogo_pronto.bin --clobber
+          gh release upload pronto pronto_saida/pronto.json --clobber
+          echo "publicado: $(du -h pronto_saida/catalogo_pronto.bin | cut -f1)"
