@@ -1,6 +1,6 @@
 # Relatório da aba temática
 
-Rodada de 30/11/2026 16:59 (Brasília).
+Rodada de 02/12/2026 01:01 (Brasília).
 
 Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 
@@ -442,8 +442,8 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 ## HALLOWEEN
 
 - Datas: 10-15 a 11-02 · ativo: False
-- **315 filmes** e **16 séries**
-- Animação: 41 filmes, 0 séries
+- **314 filmes** e **16 séries**
+- Animação: 40 filmes, 0 séries
 - Família: 29 filmes, 1 séries
 - Clássicos: 60 filmes, 0 séries
 - Romances: 9 filmes, 0 séries
@@ -594,7 +594,6 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `13465` As Aventuras de Ichabod e Sr. Sapo — palavra-chave "halloween"
 - `13509` Deu a Louca nos Monstros — palavra-chave "halloween"
 - `13555` Pague para Entrar, Reze para Sair — palavra-chave "halloween"
-- `14836` Coraline e o Mundo Secreto — palavra-chave "halloween"
 - `15138` Os Monstrinhos — palavra-chave "halloween"
 - `15762` A Noite dos Arrepios — palavra-chave "halloween"
 - `15849` A Múmia — palavra-chave "halloween"
