@@ -6,6 +6,7 @@
 # O app baixa o pronto (1 arquivo) e so confere o pronto.json para saber se
 # mudou — em vez de montar tudo e conferir ~1.270 arquivos em cada aparelho.
 # (fase 2) O pronto.json tambem traz o EM ALTA do TMDB e as GRANDES ESTRELAS.
+# (fase 3) As fontes das APIs (VIDARA, REDEMUVI, MGB AUTO) vao DENTRO do catalogo.
 # Sem mudanca = nao publica nada. Na duvida (JSON quebrado, catalogo encolheu
 # demais) = nao publica, e o pronto anterior continua valendo.
 # Segredos: TMDB_TOKEN ou TMDB_KEY (os mesmos do robo das APIs).
@@ -18,6 +19,12 @@ on:
     branches: [main]
     paths:
       - "MATRIX/**"
+  # (fase 3) os mapas das APIs vao DENTRO do catalogo: o robo de cada mapa
+  # terminou = monta de novo (o push deles nao dispara este sozinho)
+  workflow_run:
+    workflows: ["mapa_redemuvi", "Mapa da conta do PLAYER 1", "Episódios do MGB (PLAYER 1)"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:

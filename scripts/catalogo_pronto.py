@@ -14,6 +14,10 @@ vez, e publica o catalogo PRONTO:
                        anota ao montar (novelas, capas da aba tematica,
                        poster em alta).
 
+FASE 3: as fontes das APIs (VIDARA do vidara.json, REDEMUVI e MGB AUTO dos
+mapas do MATRIX) ja vao DENTRO do catalogo — o aparelho nao baixa nem aplica
+esses mapas (scripts/apis_no_catalogo.py, o mesmo passo a passo do app).
+
 FASE 2 (no pronto.json, sem mexer no catalogo):
   • EM ALTA da semana e de hoje (TMDB trending), para os destaques: o app
     nao pergunta mais ao TMDB a cada abertura;
@@ -59,7 +63,9 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import montagem_catalogo as M          # noqa: E402
 import pacote_catalogo as P            # noqa: E402
+import apis_no_catalogo as A           # noqa: E402
 
+MATRIX_RAW = "https://raw.githubusercontent.com/RAPOSO-PAUL/TeamViannaREPO/refs/heads/main/MATRIX/"
 PRONTO_ATUAL = "https://github.com/RAPOSO-PAUL/TeamViannaREPO/releases/download/pronto/pronto.json"
 
 # ---- o formato da foto (FotoDoCatalogo.kt) ----
@@ -573,6 +579,22 @@ def main():
         "ok" if alta else "não (o app pergunta ao TMDB)",
         "%d pessoas" % len(est) if est is not None else "não (o app pergunta ao TMDB)"))
 
+    # 4c) FASE 3: as fontes das APIs dentro do catalogo (a ordem do app)
+    raiz_repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+    def ler_matrix(nome):
+        local = os.path.join(raiz_repo, "MATRIX", nome)
+        try:
+            if os.path.isfile(local):
+                with open(local, "rb") as f:
+                    return f.read().decode("utf-8", errors="replace")
+            corpo, _ = P.baixar(MATRIX_RAW + nome)
+            return corpo.decode("utf-8", errors="replace") if corpo is not None else None
+        except Exception as e:
+            log("aviso: %s não lido (%s)" % (nome, str(e)[:80]))
+            return None
+    apis = A.aplicar_tudo(lista, ler_matrix, log=log)
+
     # 5) a trava do "encolheu demais"
     antes = pronto_anterior()
     if antes and not a.sempre:
@@ -599,6 +621,7 @@ def main():
         "novelas": novelas,
         "capas_do_tema": mo.capas.resultado(),
         "poster_em_alta": mo.poster.resultado(),
+        "apis": apis,
         "em_alta": alta,
         "estrelas": est,
     }
