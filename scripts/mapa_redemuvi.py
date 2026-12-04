@@ -21,6 +21,19 @@ As fichas (get_vod_info / get_series_info) ficam guardadas em
 .robo_redemuvi/ (cache do GitHub Actions, fora do repositorio): cada rodada
 so pede as NOVAS ou as que mudaram (last_modified).
 
+(04/12) SERIES COM EPISODIO NOVO: o painel NAO muda o last_modified quando
+sobe episodio numa serie que ja existe (The Chosen: o 6x04 subiu e ficou 2
+semanas fora do mapa). Agora, alem do last_modified:
+  • EM ANDAMENTO (episodio novo nos ultimos REDEMUVI_DIAS_ANDAMENTO dias,
+    padrao 60): a ficha e pedida de novo a cada rodada (2 h);
+  • as OUTRAS: em rodizio, as mais antigas primeiro — todas pelo menos uma
+    vez a cada REDEMUVI_DIAS_VOLTA dias (padrao 7);
+  • as que nunca foram conferidas assim (o cache de antes): primeiro as de
+    episodio subido mais recente (o numero do episodio no painel cresce com
+    o tempo), REDEMUVI_PRIMEIRA_VOLTA (padrao 1200) por rodada.
+  Ficha que volta VAZIA para serie que tinha episodios: fica o que tinha
+  (resposta ruim do painel nao apaga a serie do mapa).
+
 (16/11, noite) PRAZO POR RODADA: a conta NAO manda o tmdb na lista de
 filmes — cada filme precisa da ficha (~1,5 s cada). Agora:
   • as fichas sao pedidas em PARALELO (REDEMUVI_FICHAS_JUNTAS, padrao 4 —
@@ -56,6 +69,13 @@ PAUSA = float(os.environ.get("REDEMUVI_PAUSA", "0.25"))
 JUNTAS = max(1, int(os.environ.get("REDEMUVI_FICHAS_JUNTAS", "4")))
 PRAZO_S = float(os.environ.get("REDEMUVI_PRAZO_MIN", "35")) * 60
 GUARDAR_A_CADA = 200
+# (04/12) as series que o last_modified nao avisa
+DIAS_ANDAMENTO = float(os.environ.get("REDEMUVI_DIAS_ANDAMENTO", "60"))
+MAX_ANDAMENTO = int(os.environ.get("REDEMUVI_MAX_ANDAMENTO", "800"))
+DIAS_VOLTA = float(os.environ.get("REDEMUVI_DIAS_VOLTA", "7"))
+PRIMEIRA_VOLTA = int(os.environ.get("REDEMUVI_PRIMEIRA_VOLTA", "1200"))
+RODADAS_POR_DIA = 12            # o robo roda de 2 em 2 h
+DE_NOVO_EM_S = 100 * 60         # em andamento: no maximo uma vez a cada ~2 h
 
 INICIO = time.time()
 
@@ -299,8 +319,11 @@ def filmes(conta):
 def series(conta):
     lista = lista_por_categoria(conta, "get_series", "get_series_categories")
     log(f"series na conta: {len(lista)}")
-    estado = ler_estado("series.json")   # series_id -> {"lm": last_modified, "tmdb": n, "eps": [[t, e, id, ext]]}
-    pendentes = []
+    # series_id -> {"lm": last_modified, "tmdb": n, "eps": [[t, e, id, ext]],
+    #               "visto": quando a ficha foi pedida, "rec": o episodio mais novo (quando subiu)}
+    estado = ler_estado("series.json")
+    agora = int(time.time())
+    pendentes, resto = [], []
     for it in lista:
         sid = inteiro(it.get("series_id"))
         if not sid:
@@ -309,10 +332,37 @@ def series(conta):
         guardado = estado.get(str(sid))
         if guardado is None or guardado.get("lm") != lm:
             pendentes.append((sid, lm, tmdb_de(it)))
-        elif not guardado.get("tmdb") and tmdb_de(it):
-            guardado["tmdb"] = tmdb_de(it)
+        else:
+            if not guardado.get("tmdb") and tmdb_de(it):
+                guardado["tmdb"] = tmdb_de(it)
+            resto.append(((sid, lm, tmdb_de(it)), guardado))
     # as novas primeiro (as que mudaram depois)
     pendentes.sort(key=lambda p: str(p[0]) in estado)
+    n_mudaram = len(pendentes)
+
+    # (04/12) o que o last_modified nao avisa: EM ANDAMENTO a cada rodada...
+    def maior_eid(g):
+        return max((inteiro(e[2]) or 0 for e in (g.get("eps") or []) if len(e) > 2), default=0)
+    andamento = [(item, g) for item, g in resto
+                 if g.get("visto") and agora - (g.get("rec") or 0) < DIAS_ANDAMENTO * 86400
+                 and agora - g["visto"] >= DE_NOVO_EM_S]
+    andamento.sort(key=lambda x: -(x[1].get("rec") or 0))
+    andamento = andamento[:MAX_ANDAMENTO]
+    ja = {item[0] for item, _ in andamento}
+    # ... as que nunca foram conferidas (cache de antes): episodio mais novo primeiro ...
+    nunca = [(item, g) for item, g in resto if not g.get("visto") and item[0] not in ja]
+    nunca.sort(key=lambda x: -maior_eid(x[1]))
+    nunca = nunca[:PRIMEIRA_VOLTA]
+    ja.update(item[0] for item, _ in nunca)
+    # ... e o RODIZIO: as conferidas ha mais tempo, todas a cada DIAS_VOLTA dias
+    por_rodada = max(100, -(-len(lista) // int(max(1, DIAS_VOLTA * RODADAS_POR_DIA))))
+    rodizio = [(item, g) for item, g in resto
+               if g.get("visto") and item[0] not in ja and agora - g["visto"] >= 86400]
+    rodizio.sort(key=lambda x: x[1]["visto"])
+    rodizio = rodizio[:por_rodada]
+    pendentes += [item for item, _ in andamento] + [item for item, _ in nunca] + [item for item, _ in rodizio]
+    log(f"fichas de series a pedir: {n_mudaram} novas/mudaram + {len(andamento)} em andamento + "
+        f"{len(nunca)} nunca conferidas + {len(rodizio)} do rodizio")
 
     def pedir(item):
         sid, lm, tmdb_lista = item
@@ -328,6 +378,8 @@ def series(conta):
     def guardar_serie(item, j):
         sid, lm, tmdb_lista = item
         tmdb = tmdb_lista or tmdb_de(j.get("info"))
+        antes = estado.get(str(sid)) or {}
+        mais_novo = 0
         eps = []
         temporadas = j.get("episodes") or {}
         if isinstance(temporadas, list):   # alguns paineis mandam lista de listas
@@ -339,7 +391,24 @@ def series(conta):
                 n = inteiro(ep.get("episode_num"))
                 if eid and t and n:
                     eps.append([t, n, eid, ext_de(ep.get("container_extension"))])
-        estado[str(sid)] = {"lm": lm, "tmdb": tmdb or 0, "eps": eps}
+                    mais_novo = max(mais_novo, inteiro(ep.get("added")) or 0)
+        velhos = antes.get("eps") or []
+        if not eps and velhos:
+            # resposta vazia para serie que tinha episodios: fica o que tinha
+            # (sem marcar como vista: tenta de novo na proxima rodada)
+            return
+        # quando subiu o episodio mais novo: o "added" do painel; sem ele, a
+        # hora em que o robo viu episodio NOVO (serie nova conta como nova)
+        chaves_velhas = {(e[0], e[1]) for e in velhos if len(e) > 1}
+        apareceu = any((e[0], e[1]) not in chaves_velhas for e in eps)
+        rec = antes.get("rec") or 0
+        if mais_novo > 10 ** 11:          # veio em milissegundos
+            mais_novo //= 1000
+        if mais_novo:
+            rec = max(rec, min(mais_novo, agora))
+        if apareceu and (velhos or not mais_novo):
+            rec = max(rec, agora)
+        estado[str(sid)] = {"lm": lm, "tmdb": tmdb or 0, "eps": eps, "visto": agora, "rec": rec}
 
     resultados_ja = []
     resultados, recusou = fichas_em_paralelo(pendentes[:MAX_FICHAS_SERIES], pedir, PRAZO_S, anotar)
