@@ -1,6 +1,6 @@
 # Relatório da aba temática
 
-Rodada de 04/12/2026 12:42 (Brasília).
+Rodada de 05/12/2026 13:08 (Brasília).
 
 Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 
@@ -11,7 +11,7 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - Animação: 62 filmes, 1 séries
 - Família: 123 filmes, 1 séries
 - Clássicos: 9 filmes, 0 séries
-- Romances: 214 filmes, 0 séries
+- Romances: 215 filmes, 0 séries
 
 ### Filmes
 
@@ -622,7 +622,7 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `25751` Colheita Maldita 5: Campos do Terror — palavra-chave "halloween"
 - `25752` Colheita Maldita 666: Isaac Está de Volta — palavra-chave "halloween"
 - `25754` Colheita Maldita — palavra-chave "halloween"
-- `26515` Sangue Demoníaco — palavra-chave "halloween"
+- `26515` Pumpkinhead: A Vingança do Diabo — palavra-chave "halloween"
 - `26953` O Mestre dos Brinquedos — palavra-chave "halloween"
 - `32685` Ernest: O Bobo e A Fera — palavra-chave "halloween"
 - `34204` Regresso a Halloweentown — palavra-chave "halloween"
