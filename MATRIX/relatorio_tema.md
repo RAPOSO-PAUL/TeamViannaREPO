@@ -1,6 +1,6 @@
 # Relatório da aba temática
 
-Rodada de 08/12/2026 16:21 (Brasília).
+Rodada de 09/12/2026 19:07 (Brasília).
 
 Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 
@@ -353,7 +353,7 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `771` Esqueceram de Mim — palavra-chave "christmas"
 - `772` Esqueceram de Mim 2: Perdido em Nova York — palavra-chave "christmas"
 - `927` Gremlins — palavra-chave "christmas"
-- `941` Máquina Mortífera — palavra-chave "christmas party"
+- `941` Máquina Mortífera — palavra-chave "christmas"
 - `1573` Duro de Matar 2 — palavra-chave "christmas eve"
 - `1581` O Amor Não Tira Férias — palavra-chave "christmas"
 - `1585` A Felicidade Não Se Compra — palavra-chave "christmas"
