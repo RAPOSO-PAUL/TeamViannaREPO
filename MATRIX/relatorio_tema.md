@@ -1,6 +1,6 @@
 # Relatório da aba temática
 
-Rodada de 09/12/2026 19:07 (Brasília).
+Rodada de 10/12/2026 20:47 (Brasília).
 
 Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 
@@ -442,7 +442,7 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 ## HALLOWEEN
 
 - Datas: 10-15 a 11-02 · ativo: False
-- **314 filmes** e **16 séries**
+- **313 filmes** e **16 séries**
 - Animação: 40 filmes, 0 séries
 - Família: 29 filmes, 1 séries
 - Clássicos: 60 filmes, 0 séries
@@ -518,7 +518,6 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `3079` A Maldição de Frankenstein — palavra-chave "halloween"
 - `3933` A Noiva Cadáver — palavra-chave "halloween"
 - `4011` Os Fantasmas se Divertem — palavra-chave "halloween"
-- `4232` Pânico — palavra-chave "halloween"
 - `4233` Pânico 2 — palavra-chave "halloween"
 - `4234` Pânico 3 — palavra-chave "halloween"
 - `4256` Todo Mundo em Pânico 3 — palavra-chave "halloween"
