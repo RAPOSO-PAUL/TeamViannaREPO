@@ -1,4 +1,4 @@
-#gerado	1796851066826
+#gerado	1796898601513
 1144107	117721	mp4	A Lenda de Hei 2	
 1780407	117486	m3u8	Snoopy Apresenta: 12 Dias do Beagle	
 219578	116875	mp4	Advance and Be Mechanized	
@@ -331,7 +331,7 @@
 1219926	90348	m3u8	South Park (Não Recomendado Para Menores)	
 12233	90206	mp4	Oliver e Sua Turma	
 11970	90205	mp4	Hércules	
-845387	88539	mp4	maboroshi	
+845387	88539	m3u8	maboroshi	
 13205	88537	mp4	Bambi 2: O Grande Príncipe da Floresta	
 912828	88493	m3u8	Te Prego Lá Fora	
 12092	88467	m3u8	Alice no País das Maravilhas	
@@ -395,9 +395,9 @@
 15015	54591	m3u8	Barbie como Rapunzel	
 15165	54590	m3u8	Barbie em A Princesa e a Plebéia	
 18198	54589	mp4	Barbie Butterfly: A Nova Aventura em Fairytopia	
-13002	54587	mp4	Barbie em as 12 Princesas Bailarinas	
+13002	54587	m3u8	Barbie em as 12 Princesas Bailarinas	
 16962	54585	mp4	Barbie Fairytopia - A Magia do Arco-Íris	
-13283	54584	mp4	Barbie em a Princesa da Ilha	
+13283	54584	m3u8	Barbie em a Princesa da Ilha	
 13004	54583	m3u8	Barbie e o Castelo de Diamante	
 23566	54582	m3u8	Barbie e As Três Mosqueteiras	
 34134	54581	m3u8	Barbie: Vida de Sereia	
@@ -527,7 +527,7 @@
 739542	13187	mp4	America: The Motion Picture	
 585083	13083	m3u8	Hotel Transilvânia: Transformonstrão	
 841755	12995	m3u8	Mortal Kombat Legends: Batalha dos Reinos	
-523366	12953	mp4	O Cavaleiro do Dragão	
+523366	12953	m3u8	O Cavaleiro do Dragão	
 843906	12929	m3u8	Diretamente de Lugar Nenhum: Scooby-Doo! Encontra Coragem	
 858064	12762	m3u8	Ataque dos Mortos-Vivos	
 839100	12761	m3u8	Bright: Alma de Samurai	
@@ -560,7 +560,7 @@
 504827	11636	m3u8	Bob's Burger: O Filme	
 887357	11618	mp4	Lanterna Verde: Cuidado Com Meu Poder	
 149870	11615	mp4	Vidas ao Vento	
-460793	11614	mp4	Olaf em uma Nova Aventura Congelante de Frozen	
+460793	11614	m3u8	Olaf em uma Nova Aventura Congelante de Frozen	
 400155	11592	m3u8	Hotel Transilvânia 3: Férias Monstruosas	
 765172	11566	mp4	O Despertar das Tartarugas Ninja: O Filme	
 676705	11545	mp4	Princesa por Acidente	
@@ -842,7 +842,7 @@
 1184918	1095	m3u8	Robô Selvagem	
 698687	1087	m3u8	Transformers: O Início	
 324857	1034	m3u8	Homem-Aranha: No Aranhaverso	
-569094	1032	mp4	Homem-Aranha: Através do Aranhaverso	
+569094	1032	m3u8	Homem-Aranha: Através do Aranhaverso	
 41216	934	mp4	A Lenda dos Guardiões	
 1311031	930	m3u8	Demon Slayer: Kimetsu no Yaiba Castelo Infinito	
 586954	878	m3u8	Tina & Téo: A Pedra Encantada	
@@ -1087,8 +1087,8 @@
 118	90190	mp4	A Fantástica Fábrica de Chocolate	
 580	90185	mp4	Tubarão 87 - A Vingança	
 10907	90181	m3u8	As Aventuras de Robin Hood	
-241259	90153	mp4	Alice Através do Espelho	
-245703	89997	mp4	Destino Especial	
+241259	90153	m3u8	Alice Através do Espelho	
+245703	89997	m3u8	Destino Especial	
 558394	88337	m3u8	Detetives do Prédio Azul 2: O Mistério Italiano	
 297725	88321	m3u8	O Homem Que Matou Dom Quixote	
 15789	87876	m3u8	Pateta: O Filme	
@@ -1115,10 +1115,10 @@
 10974	54895	mp4	Armadura de Deus	
 42759	54679	mp4	Catástrofe nas Selvas	
 58574	54569	mp4	Sherlock Holmes: O Jogo de Sombras	
-9732	54563	mp4	O Rei Leão II: O Reino de Simba	
+9732	54563	m3u8	O Rei Leão II: O Reino de Simba	
 333484	54072	m3u8	Sete Homens e Um Destino	
 11976	52145	mp4	A Lenda	
-11362	51219	mp4	O Conde de Monte Cristo	
+11362	51219	m3u8	O Conde de Monte Cristo	
 26428	50110	mp4	Alexandria	
 1691893	48864	m3u8	Plight	
 2331	48792	m3u8	Jesus: A Maior História de Todos os Tempos	
@@ -1388,7 +1388,7 @@
 1865	1845	m3u8	Piratas do Caribe: Navegando em Águas Misteriosas	
 1894	1844	m3u8	Star Wars: Episódio II - Ataque dos Clones	
 1895	1843	mp4	Star Wars: Episódio III - A Vingança dos Sith	
-140607	1840	mp4	Star Wars: O Despertar da Força	
+140607	1840	m3u8	Star Wars: O Despertar da Força	
 181808	1839	m3u8	Star Wars: Os Últimos Jedi	
 181812	1838	mp4	Star Wars: A Ascensão Skywalker	
 671	1833	mp4	Harry Potter e a Pedra Filosofal	
@@ -2048,7 +2048,7 @@
 1215162	90587	mp4	O Vingador da Iugoslávia 2	
 290595	90585	mp4	O Caçador e a Rainha do Gelo	
 2749	90579	mp4	15 Minutos	
-11595	90578	mp4	48 Horas, Parte 2	
+11595	90578	m3u8	48 Horas, Parte 2	
 49849	90572	mp4	Cowboys & Aliens	
 424783	90561	mp4	Bumblebee	
 27205	90551	mp4	A Origem	
@@ -2074,7 +2074,7 @@
 204082	90385	mp4	Linha de Frente	
 1276073	90362	mp4	Explosão no Trem-Bala	
 1119878	90331	m3u8	Missão Resgate: Vingança	
-1017163	90306	mp4	Força Bruta: Punição	
+1017163	90306	m3u8	Força Bruta: Punição	
 1465038	90304	m3u8	Disputa Final	
 15515	90293	m3u8	Simbad e a Princesa	
 11474	90283	mp4	Os Selvagens da Noite	
@@ -2912,7 +2912,7 @@
 695080	5398	m3u8	Uma Noite Violenta em New York	
 811941	5392	mp4	Devara: Rei dos Mares - Parte 1	
 1361042	5367	m3u8	Ballistic	
-60672	5348	mp4	Rios Vermelhos 2 - Anjos do Apocalipse	
+60672	5348	m3u8	Rios Vermelhos 2 - Anjos do Apocalipse	
 1184889	5330	m3u8	Tudo pelo Meu Irmão	
 1077969	5323	m3u8	Guerra Contra o Terror	
 455236	5292	m3u8	O Carma de Um Assassino	
@@ -3352,7 +3352,7 @@
 1208561	313	m3u8	A Arte das Oito Armas	
 2026	298	m3u8	Refém	
 9056	291	mp4	Police Story: A Guerra das Drogas	
-22907	285	mp4	Ladrões	
+22907	285	m3u8	Ladrões	
 955555	276	mp4	Força Bruta: Sem Saída	
 1093995	259	m3u8	Missão Suicida	
 1180906	245	mp4	Amanhecer Sangrento	
@@ -4392,7 +4392,7 @@
 526019	91077	mp4	Sócias em Guerra	
 354861	91073	mp4	Correndo Atrás de um Pai	
 5971	91069	m3u8	Não Somos Anjos	
-11077	91050	mp4	O Pestinha	
+11077	91050	m3u8	O Pestinha	
 9474	91049	m3u8	Meu Nome é Ninguém	
 864168	91047	m3u8	Loucas em Apuros	
 1179664	91044	m3u8	Mate-me se Puder	
@@ -4435,7 +4435,7 @@
 11025	90289	mp4	No Pique de Nova York	
 10022	90259	mp4	Operação Babá	
 10074	90244	mp4	Loucos Sobre Rodas	
-9410	90218	mp4	Grandes Esperanças	
+9410	90218	m3u8	Grandes Esperanças	
 2976	90217	mp4	Hairspray: Em Busca da Fama	
 3049	90198	m3u8	Ace Ventura: Um Detetive Diferente	
 7278	90197	mp4	Espartalhões	
@@ -4766,7 +4766,7 @@
 17927	14131	m3u8	Pelas Garotas e Pela Glória	
 462883	14119	m3u8	Pica-Pau: O Filme	
 489930	14118	mp4	Ponto Cego	
-41275	14114	mp4	Python	
+41275	14114	m3u8	Python	
 433310	14112	m3u8	Quando nos Conhecemos	
 645998	14089	m3u8	Preso em Casa	
 515001	14074	mp4	Jojo Rabbit	
@@ -5014,7 +5014,7 @@
 791295	8896	m3u8	Quase Morta	
 934197	8887	m3u8	Pretty Problems	
 958854	8883	m3u8	Sur la branche	
-1072371	8872	mp4	Nosso Amigo Extraordinário	
+1072371	8872	m3u8	Nosso Amigo Extraordinário	
 929849	8865	m3u8	Miss Futuro	
 957800	8851	m3u8	Brie's Bake Off Challenge	
 943818	8821	m3u8	De Volta à Ativa	
@@ -5841,7 +5841,7 @@
 9273	90246	mp4	Ace Ventura 2: Um Maluco na África	
 117	90200	m3u8	Os Intocáveis	
 13939	88474	mp4	Desejo de Matar	
-775790	88204	mp4	Abismos	
+775790	88204	m3u8	Abismos	
 38322	85679	m3u8	Vovó... Zona 3: Tal Pai, Tal Filho	
 519674	82409	m3u8	O Passado	
 13942	78947	mp4	O Assassino do Alfabeto	
@@ -5874,7 +5874,7 @@
 654	45791	mp4	Sindicato de Ladrões	
 8688	45786	mp4	Olhos de Serpente	
 9411	45674	mp4	Possuídos	
-10622	45635	mp4	Mr. Nice Guy: Bom de Briga	
+10622	45635	m3u8	Mr. Nice Guy: Bom de Briga	
 520663	42728	mp4	A Mulher na Janela	
 93	42445	mp4	Anatomia de um Crime	
 55846	42230	m3u8	Blitz	
@@ -6445,7 +6445,7 @@
 1255187	90357	m3u8	A Vida dos Leopardos	
 1128717	90336	mp4	Explorando o Desconhecido: A Pirâmide Perdida	
 1105948	90327	m3u8	Incompatível com a Vida	
-947763	88407	mp4	Endurance	
+947763	88407	m3u8	Endurance	
 542784	88264	m3u8	Operação Resgate – Caverna na Tailândia	
 1774357	87899	mp4	Bruce, Brenda, David: O menino que nasceu três vezes	
 1596335	78931	m3u8	O Documentário da IA: Ou Como Me Tornei Otimista Diante do Apocalipse	
@@ -7878,7 +7878,7 @@
 94901	90006	mp4	Doce Tentação	
 108221	90001	mp4	O Resgate de Jessica	
 87502	88535	m3u8	O Voo	
-23169	88532	mp4	Lembranças	
+23169	88532	m3u8	Lembranças	
 575184	88482	m3u8	O Vigia	
 686	88472	m3u8	Contato	
 443463	88460	m3u8	Sem Rastros	
@@ -8945,7 +8945,7 @@
 25	6312	mp4	Soldado Anônimo	
 658777	6304	m3u8	Freaks: Um de Nós	
 833428	6295	m3u8	Querida Léa	
-1150331	6288	mp4	Amor e Preconceito	
+1150331	6288	m3u8	Amor e Preconceito	
 848439	6274	m3u8	O Jogo da Rainha	
 1030627	6271	m3u8	Domingo à Noite	
 535845	6269	m3u8	Brian Banks: Um Sonho Interrompido	
@@ -8963,7 +8963,7 @@
 1367	6140	mp4	Rocky II: A Revanche	
 1375	6137	mp4	Rocky V	
 1246	6135	mp4	Rocky Balboa	
-74997	6132	mp4	A Centopéia Humana 2	
+74997	6132	m3u8	A Centopéia Humana 2	
 278	6127	m3u8	Um Sonho de Liberdade	
 1269953	6098	m3u8	Pés de Peixe	
 899328	6096	m3u8	Objetos Raros	
@@ -8992,7 +8992,7 @@
 962558	5859	m3u8	Os Irmãos de Leila	
 776503	5858	mp4	No Ritmo do Coração	
 265193	5857	mp4	O Segredo das Águas	
-975762	5848	mp4	Sob as Estrelas	
+975762	5848	m3u8	Sob as Estrelas	
 1131499	5840	m3u8	Perdas e Ganhos	
 1362101	5834	mp4	A Caverna Azul	
 803690	5827	mp4	Langue étrangère	
@@ -10520,7 +10520,7 @@
 696506	90473	mp4	Mickey 17	
 614933	90457	mp4	Atlas	
 1924	90383	m3u8	Superman: O Filme	
-1125510	90333	mp4	O Poço 2	
+1125510	90333	m3u8	O Poço 2	
 1979	90285	mp4	Quarteto Fantástico e o Surfista Prateado	
 185	90239	mp4	Laranja Mecânica	
 199	90136	m3u8	Jornada nas Estrelas: Primeiro Contato	
@@ -10606,7 +10606,7 @@
 870404	12412	m3u8	Meteoro: A Fuga	
 624860	12403	mp4	Matrix Resurrections	
 739413	12279	m3u8	Mãe x Androides	
-760873	12257	mp4	Refúgio	
+760873	12257	m3u8	Refúgio	
 919269	12222	m3u8	I Am Mortal	
 665828	12164	m3u8	Bigbug	
 575322	12155	m3u8	Gemini: O Planeta Sombrio	
@@ -10679,7 +10679,7 @@
 614869	7780	mp4	A Criatura do Deserto	
 854887	7774	m3u8	Gods of the Deep	
 514207	7762	m3u8	Attraction 2: A Invasão	
-932420	7729	mp4	Code 8: Renegados - Parte II	
+932420	7729	m3u8	Code 8: Renegados - Parte II	
 1091923	7719	m3u8	Vidas Paralelas	
 876911	7718	m3u8	Parallel	
 9920	7664	mp4	Ultravioleta	
@@ -11493,8 +11493,8 @@
 527641	90437	m3u8	A Cinco Passos de Você	
 1141202	90337	m3u8	Táticas do Amor 2	
 1093231	90322	m3u8	A Mãe da Noiva	
-1025805	90308	mp4	Ardente Paciência	
-11812	90202	mp4	Tudo para Ficar com Ele	
+1025805	90308	m3u8	Ardente Paciência	
+11812	90202	m3u8	Tudo para Ficar com Ele	
 4379	88518	mp4	A Sogra	
 283350	88181	mp4	Antes do Adeus	
 42950	87975	m3u8	E Se... Você Tivesse uma Segunda Chance?	
@@ -12385,14 +12385,14 @@
 1423191	87872	mp4	Resident Evil	
 346364	87268	m3u8	It: A Coisa	
 10987	85963	m3u8	Halloween 6: A Última Vingança	
-11361	85962	mp4	Halloween 5: A Vingança de Michael Myers	
-11357	85961	mp4	Halloween 4: O Retorno de Michael Myers	
+11361	85962	m3u8	Halloween 5: A Vingança de Michael Myers	
+11357	85961	m3u8	Halloween 4: O Retorno de Michael Myers	
 12699	85762	mp4	Hellraiser: O Mundo do Inferno	
 17455	85761	mp4	Hellraiser: O Retorno dos Mortos	
 11246	85760	mp4	Hellraiser: Caçador do Inferno	
 12597	85759	m3u8	Hellraiser: Inferno	
 612882	85683	m3u8	O Lago da Morte	
-790	85681	mp4	A Bruma Assassina	
+790	85681	m3u8	A Bruma Assassina	
 439015	85654	m3u8	Slender Man: Pesadelo Sem Rosto	
 631583	85567	m3u8	O Sacrifício	
 9793	85521	m3u8	Viagem Maldita 2: O Retorno dos Malditos	
@@ -13925,7 +13925,7 @@
 631843	99863	mp4	Tempo	
 685014	99832	m3u8	A Modelo e o Fotógrafo	
 394661	99452	m3u8	Sacrifício	
-1470424	99439	m3u8	Inteligência Hostil	
+1470424	99439	mp4	Inteligência Hostil	
 1492640	99438	m3u8	Unabomber	
 1244531	94847	m3u8	Tubarão de Guerra	
 218043	94074	mp4	O Apocalipse	
@@ -13979,7 +13979,7 @@
 931	90194	mp4	Inverno de Sangue em Veneza	
 4614	90155	mp4	A Soma de Todos os Medos	
 3594	90128	m3u8	Número 23	
-550201	89666	mp4	A Piscina	
+550201	89666	m3u8	A Piscina	
 437	88498	mp4	Cubo 2: Hipercubo	
 452832	88461	m3u8	Calmaria	
 681580	88353	mp4	Não Matarás	
@@ -14276,7 +14276,7 @@
 1059162	8488	m3u8	7 Churches	
 1160025	8473	m3u8	Perdida no Deserto	
 1214891	8472	m3u8	Navio de Sangue	
-940143	8471	mp4	A Informante	
+940143	8471	m3u8	A Informante	
 488623	8454	mp4	Rastros de um Sequestro	
 43947	8450	mp4	Doce Vingança	
 207768	8424	mp4	Doce Vingança 2	
@@ -14308,7 +14308,7 @@
 957314	7814	m3u8	Carona Aterrorizante	
 1026436	7804	mp4	A Garota de Miller	
 1096197	7795	mp4	Desespero Profundo	
-1053544	7791	mp4	O Abismo	
+1053544	7791	m3u8	O Abismo	
 800762	7787	m3u8	Programa DNA	
 792678	7786	m3u8	Cubo: A Caixa do Medo	
 937895	7753	m3u8	Atraídos pelo Desejo	
