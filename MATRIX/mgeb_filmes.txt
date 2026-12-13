@@ -1,4 +1,8 @@
-#gerado	1797087300838
+#gerado	1797143392414
+287233	118212	mp4	Tom e Jerry: O Dragão Perdido	
+72972	118211	mp4	Tom e Jerry e O Mágico de Oz	
+1014028	118208	mp4	Meu Nome É Maalum	
+455411	118204	mp4	Tom e Jerry: A Fantástica Fábrica de Chocolates	
 947502	118200	mp4	Em Ondas	
 296559	118190	mp4	Bob Esponja – Aventuras Vikings	
 1144107	117721	mp4	A Lenda de Hei 2	
@@ -1448,6 +1452,7 @@
 714	114	m3u8	007: O Amanhã Nunca Morre	
 1234731	107	mp4	Anaconda	
 840464	90	mp4	Destruição Final 2	
+76395	118201	mp4	O Ultimato	
 1548708	117961	m3u8	Sakamoto Days	
 1458215	117672	m3u8	The Gentleman Thief	
 1492655	117666	m3u8	Souls Chapel	
@@ -3547,6 +3552,8 @@
 1361154	263	m3u8	Plantão de Natal	
 1325888	262	m3u8	A Carta de Natal	
 1030969	244	m3u8	Uma Faísca de Natal	
+1689950	118207	mp4	Chick Flick	
+52449	118205	mp4	Professora Sem Classe	
 1515392	118194	m3u8	Dia Ruim	
 1417127	117964	m3u8	Tout va super	
 81611	117713	mp4	Das deutsche Kettensägenmassaker	
@@ -6114,6 +6121,7 @@
 1062907	55	mp4	Matador Improvável	
 1310871	39	mp4	A Marca do Mal	
 681434	34	m3u8	Conselhos De Um Serial Killer Aposentado	
+1158642	118210	mp4	Jean-Michel Basquiat	
 1376387	117952	m3u8	Viva Marília	
 1601652	117951	m3u8	O Maior Redator de Discursos do Mundo	
 1780359	117947	m3u8	Jão: Memórias Póstumas	
@@ -6627,6 +6635,7 @@
 1588671	175	m3u8	O Grande Roubo do Louvre: O Crime Minuto a Minuto	
 1610413	129	mp4	A Última Aventura: Nos Bastidores de Stranger Things 5	
 1465743	127	m3u8	Wizkid: De Lagos Para o Mundo	
+74570	118209	mp4	Eu Te Amo	
 1567	118169	mp4	Sozinho Contra Todos	
 1764980	117969	m3u8	Worth More Than Gold	
 1769169	117968	m3u8	What I'd Do for Love	
@@ -10242,6 +10251,7 @@
 1220802	2734	m3u8	Was Once a Hero	
 634524	2171	m3u8	Terra dos Bravos	
 648878	1195	mp4	Eddington	
+1170608	118203	m3u8	Duna: Parte Três	
 434853	117953	m3u8	À Beira do Colapso	
 8974	117699	m3u8	Guerra dos Mundos	
 1300968	117417	m3u8	Jogos Vorazes: Amanhecer na Colheita	
