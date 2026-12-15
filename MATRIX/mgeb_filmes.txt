@@ -1,4 +1,7 @@
-#gerado	1797258405524
+#gerado	1797338847194
+1873133	118247	m3u8	A Divina Comédia: Inferno	
+1519780	118244	m3u8	O Diário de um Banana no Natal: Apertem os Cintos	
+1817736	118237	m3u8	Corredora: A Rena que Mudou o Natal	
 287233	118212	mp4	Tom e Jerry: O Dragão Perdido	
 72972	118211	mp4	Tom e Jerry e O Mágico de Oz	
 1014028	118208	mp4	Meu Nome É Maalum	
@@ -1452,6 +1455,10 @@
 714	114	m3u8	007: O Amanhã Nunca Morre	
 1234731	107	mp4	Anaconda	
 840464	90	mp4	Destruição Final 2	
+1625106	118239	m3u8	Permafrost	
+1078446	118231	m3u8	Noite Ainda Mais Infeliz	
+1316427	118229	m3u8	7 كلاب	
+1418709	118228	m3u8	Porrada	
 76395	118201	mp4	O Ultimato	
 1548708	117961	m3u8	Sakamoto Days	
 1458215	117672	m3u8	The Gentleman Thief	
@@ -3552,6 +3559,10 @@
 1361154	263	m3u8	Plantão de Natal	
 1325888	262	m3u8	A Carta de Natal	
 1030969	244	m3u8	Uma Faísca de Natal	
+1751598	118245	m3u8	Romance de Outro Mundo	
+1379537	118243	m3u8	A Galerista	
+1288059	118240	m3u8	I Want Your Sex	
+1045968	118232	m3u8	The Fox	
 1689950	118207	mp4	Chick Flick	
 52449	118205	mp4	Professora Sem Classe	
 1515392	118194	m3u8	Dia Ruim	
@@ -5594,6 +5605,7 @@
 1243460	71	m3u8	Joe e a Viagem de Carro	
 1284505	70	mp4	Férias Forçadas	
 467905	45	mp4	Manual Prático da Vingança Lucrativa	
+1287520	118233	m3u8	November 1963	
 1032389	117966	m3u8	Tuesday Traders	
 1660400	117963	m3u8	This Is Birmingham	
 7291	116855	mp4	36	
@@ -6121,6 +6133,8 @@
 1062907	55	mp4	Matador Improvável	
 1310871	39	mp4	A Marca do Mal	
 681434	34	m3u8	Conselhos De Um Serial Killer Aposentado	
+1824685	118246	m3u8	Quem Matou a Viúva do Banqueiro?	
+1732479	118242	m3u8	A 14ª Emenda	
 1158642	118210	mp4	Jean-Michel Basquiat	
 1376387	117952	m3u8	Viva Marília	
 1601652	117951	m3u8	O Maior Redator de Discursos do Mundo	
@@ -6635,6 +6649,7 @@
 1588671	175	m3u8	O Grande Roubo do Louvre: O Crime Minuto a Minuto	
 1610413	129	mp4	A Última Aventura: Nos Bastidores de Stranger Things 5	
 1465743	127	m3u8	Wizkid: De Lagos Para o Mundo	
+1408207	118230	m3u8	O Nascimento de Cristo: ZERO D.C.	
 74570	118209	mp4	Eu Te Amo	
 1567	118169	mp4	Sozinho Contra Todos	
 1764980	117969	m3u8	Worth More Than Gold	
@@ -10251,6 +10266,7 @@
 1220802	2734	m3u8	Was Once a Hero	
 634524	2171	m3u8	Terra dos Bravos	
 648878	1195	mp4	Eddington	
+1198746	118236	m3u8	Above the Below	
 1170608	118203	m3u8	Duna: Parte Três	
 434853	117953	m3u8	À Beira do Colapso	
 8974	117699	m3u8	Guerra dos Mundos	
@@ -11083,6 +11099,7 @@
 207932	371	mp4	Inferno	
 1290432	216	mp4	Vida Privada	
 680493	83	mp4	Terror em Silent Hill: Regresso Para o Inferno	
+1452168	118235	m3u8	Behemoth! Uma Vida Composta em Peças	
 1559980	112975	m3u8	Gospel de Natal	
 1716931	106238	mp4	Disco Inferno	
 1050040	105518	mp4	Só Amor e Mil Canções	
@@ -11174,6 +11191,7 @@
 1229563	333	m3u8	A Onda	
 1371185	154	m3u8	Song Sung Blue: Um Sonho a Dois	
 1442908	69	m3u8	Os Cantores	
+1125822	118234	m3u8	Amor Fora do Mapa	
 1866031	118197	mp4	Sing: Holiday Dance-Off	
 1298472	117956	m3u8	Caindo Como Flocos de Neve	
 282970	117490	mp4	Clube dos Suicidas	
@@ -11685,6 +11703,9 @@
 1268609	62	mp4	Pavana	
 1316092	58	m3u8	“O Morro dos Ventos Uivantes”	
 1131822	53	m3u8	Traição Entre Amigas	
+1500890	118241	m3u8	A Caixa do Demônio	
+1419806	118238	m3u8	Virtuosas	
+1645603	118227	m3u8	Night of the Living Dead	
 1394926	117967	m3u8	Watchful Eyes	
 1859695	117950	m3u8	A Divina Comédia: Inferno	
 1646122	117731	m3u8	The Snow Demon	
