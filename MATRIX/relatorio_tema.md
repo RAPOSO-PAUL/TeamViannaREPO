@@ -1,6 +1,6 @@
 # Relatório da aba temática
 
-Rodada de 15/12/2026 00:15 (Brasília).
+Rodada de 15/12/2026 23:50 (Brasília).
 
 Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 
@@ -580,7 +580,7 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `11618` A Casa Amaldiçoada — palavra-chave "halloween"
 - `11683` Terra dos Mortos — palavra-chave "halloween"
 - `11797` A Hora do Espanto — palavra-chave "halloween"
-- `11868` Horror de Drácula — palavra-chave "halloween"
+- `11868` O Vampiro da Noite — palavra-chave "halloween"
 - `11905` A Companhia dos Lobos — palavra-chave "halloween"
 - `11932` A Noiva de Chucky — palavra-chave "halloween"
 - `12110` Drácula: Morto, mas Feliz — palavra-chave "halloween"
