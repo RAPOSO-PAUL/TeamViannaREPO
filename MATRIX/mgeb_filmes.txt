@@ -1,4 +1,4 @@
-#gerado	1797447575338
+#gerado	1797470845523
 1873133	118247	m3u8	A Divina Comédia: Inferno	
 1519780	118244	m3u8	O Diário de um Banana no Natal: Apertem os Cintos	
 1817736	118237	m3u8	Corredora: A Rena que Mudou o Natal	
@@ -10266,6 +10266,7 @@
 1220802	2734	m3u8	Was Once a Hero	
 634524	2171	m3u8	Terra dos Bravos	
 648878	1195	mp4	Eddington	
+1003596	118269	m3u8	Vingadores: Doutor Destino	
 1198746	118236	m3u8	Above the Below	
 1170608	118203	m3u8	Duna: Parte Três	
 434853	117953	m3u8	À Beira do Colapso	
@@ -11703,6 +11704,7 @@
 1268609	62	mp4	Pavana	
 1316092	58	m3u8	“O Morro dos Ventos Uivantes”	
 1131822	53	m3u8	Traição Entre Amigas	
+0	118270	mp4	Final Supercopa São Paulo de Futebol Júnior	
 1500890	118241	m3u8	A Caixa do Demônio	
 1419806	118238	m3u8	Virtuosas	
 1645603	118227	m3u8	Night of the Living Dead	
@@ -13320,7 +13322,6 @@
 214	1830	mp4	Jogos Mortais III	
 11917	1826	m3u8	Jogos Mortais V	
 22804	1824	mp4	Jogos Mortais VI	
-41439	1823	m3u8	Jogos Mortais: O Final	
 298250	1822	mp4	Jogos Mortais: Jigsaw	
 602734	1820	m3u8	Espiral: O Legado de Jogos Mortais	
 951491	1818	m3u8	Jogos Mortais X	
