@@ -1,4 +1,4 @@
-#gerado	1797470845523
+#gerado	1797496461284
 1873133	118247	m3u8	A Divina Comédia: Inferno	
 1519780	118244	m3u8	O Diário de um Banana no Natal: Apertem os Cintos	
 1817736	118237	m3u8	Corredora: A Rena que Mudou o Natal	
@@ -3559,6 +3559,7 @@
 1361154	263	m3u8	Plantão de Natal	
 1325888	262	m3u8	A Carta de Natal	
 1030969	244	m3u8	Uma Faísca de Natal	
+1620662	118271	m3u8	Os Campeões	
 1751598	118245	m3u8	Romance de Outro Mundo	
 1379537	118243	m3u8	A Galerista	
 1288059	118240	m3u8	I Want Your Sex	
@@ -6649,6 +6650,7 @@
 1588671	175	m3u8	O Grande Roubo do Louvre: O Crime Minuto a Minuto	
 1610413	129	mp4	A Última Aventura: Nos Bastidores de Stranger Things 5	
 1465743	127	m3u8	Wizkid: De Lagos Para o Mundo	
+1205307	118275	m3u8	A Mulher de Rosa	
 1408207	118230	m3u8	O Nascimento de Cristo: ZERO D.C.	
 74570	118209	mp4	Eu Te Amo	
 1567	118169	mp4	Sozinho Contra Todos	
@@ -9491,6 +9493,8 @@
 1032892	42	mp4	Em Um Piscar de Olhos	
 1629382	37	mp4	Street Flow 3	
 1317288	36	m3u8	Marty Supreme	
+1197662	118273	m3u8	Um Natal Diferente	
+1178532	118272	m3u8	O Menino e o Panda	
 54113	116870	mp4	A Princesa Encantada II: O Segredo do Castelo	
 978998	112974	m3u8	Procura-se: Lucy	
 279148	105683	mp4	Labirinto: O Desafio Final	
@@ -10827,6 +10831,7 @@
 1380279	2329	m3u8	Perturbado Pelo Passado	
 1254135	2227	mp4	13 Dias, 13 Noites	
 652	1455	m3u8	Tróia	
+1532610	118274	m3u8	INK	
 1287145	117511	m3u8	Madfabulous	
 1458300	112982	m3u8	The Mosquito Bowl	
 24248	105328	mp4	Barrabás	
@@ -11100,6 +11105,7 @@
 207932	371	mp4	Inferno	
 1290432	216	mp4	Vida Privada	
 680493	83	mp4	Terror em Silent Hill: Regresso Para o Inferno	
+1391239	118276	m3u8	A Grande Estreia	
 1452168	118235	m3u8	Behemoth! Uma Vida Composta em Peças	
 1559980	112975	m3u8	Gospel de Natal	
 1716931	106238	mp4	Disco Inferno	
@@ -11704,7 +11710,6 @@
 1268609	62	mp4	Pavana	
 1316092	58	m3u8	“O Morro dos Ventos Uivantes”	
 1131822	53	m3u8	Traição Entre Amigas	
-0	118270	mp4	Final Supercopa São Paulo de Futebol Júnior	
 1500890	118241	m3u8	A Caixa do Demônio	
 1419806	118238	m3u8	Virtuosas	
 1645603	118227	m3u8	Night of the Living Dead	
