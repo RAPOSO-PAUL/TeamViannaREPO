@@ -1,6 +1,6 @@
 # Relatório da aba temática
 
-Rodada de 17/12/2026 11:00 (Brasília).
+Rodada de 18/12/2026 10:41 (Brasília).
 
 Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 
@@ -442,7 +442,7 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 ## HALLOWEEN
 
 - Datas: 10-15 a 11-02 · ativo: False
-- **313 filmes** e **16 séries**
+- **312 filmes** e **16 séries**
 - Animação: 40 filmes, 0 séries
 - Família: 29 filmes, 1 séries
 - Clássicos: 60 filmes, 0 séries
@@ -524,7 +524,6 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `4488` Sexta-Feira 13 — palavra-chave "halloween"
 - `6069` As Bruxas de Eastwick — palavra-chave "halloween"
 - `6435` Da Magia à Sedução — palavra-chave "halloween"
-- `6466` Freddy vs. Jason — palavra-chave "halloween"
 - `8204` As Crônicas de Spiderwick — palavra-chave "halloween"
 - `8408` Dia dos Mortos — palavra-chave "halloween"
 - `8839` Gasparzinho, o Fantasminha Camarada — palavra-chave "halloween"
