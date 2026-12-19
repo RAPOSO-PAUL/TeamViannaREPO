@@ -1,13 +1,13 @@
 # Relatório da aba temática
 
-Rodada de 18/12/2026 10:41 (Brasília).
+Rodada de 19/12/2026 09:58 (Brasília).
 
 Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 
 ## NATAL
 
 - Datas: 10-21 a 01-06 · ativo: True
-- **538 filmes** e **5 séries**
+- **539 filmes** e **5 séries**
 - Animação: 62 filmes, 1 séries
 - Família: 123 filmes, 1 séries
 - Clássicos: 9 filmes, 0 séries
@@ -350,6 +350,7 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `364` Batman: O Retorno — palavra-chave "christmas"
 - `508` Simplesmente Amor — palavra-chave "christmas"
 - `562` Duro de Matar — palavra-chave "christmas party"
+- `671` Harry Potter e a Pedra Filosofal — palavra-chave "christmas"
 - `771` Esqueceram de Mim — palavra-chave "christmas"
 - `772` Esqueceram de Mim 2: Perdido em Nova York — palavra-chave "christmas"
 - `927` Gremlins — palavra-chave "christmas"
@@ -414,7 +415,6 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `419680` Pai em Dose Dupla 2 — palavra-chave "christmas"
 - `426543` O Quebra-Nozes e os Quatro Reinos — palavra-chave "christmas"
 - `454467` Noelle — palavra-chave "christmas"
-- `460793` Olaf em uma Nova Aventura Congelante de Frozen — palavra-chave "christmas"
 
 ### Séries
 
