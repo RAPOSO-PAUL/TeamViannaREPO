@@ -1,4 +1,4 @@
-#gerado	1797867769374
+#gerado	1797894346193
 1873133	118247	m3u8	A Divina Comédia: Inferno	
 1519780	118244	m3u8	O Diário de um Banana no Natal: Apertem os Cintos	
 1817736	118237	m3u8	Corredora: A Rena que Mudou o Natal	
@@ -13,7 +13,7 @@
 219578	116875	mp4	Advance and Be Mechanized	
 1146058	106201	m3u8	O Peixe Pout-Pout	
 1760311	106181	mp4	Barbie em O Quebra-Nozes	
-791523	106166	m3u8	O Bosque Selvagem	
+791523	106166	mp4	O Bosque Selvagem	
 1165841	105647	m3u8	Tainá e os Guardiões da Amazônia - Em Busca da Flecha Azul	
 382260	105610	m3u8	Team Hot Wheels: A Mega Corrida	
 44728	105573	mp4	One Piece: The Curse of the Sacred Sword	
@@ -3560,6 +3560,7 @@
 1361154	263	m3u8	Plantão de Natal	
 1325888	262	m3u8	A Carta de Natal	
 1030969	244	m3u8	Uma Faísca de Natal	
+308084	118582	mp4	Tangerina	
 1600653	118326	m3u8	12 Encontros Antes do Natal	
 1620662	118271	m3u8	Os Campeões	
 1751598	118245	m3u8	Romance de Outro Mundo	
@@ -6652,6 +6653,7 @@
 1588671	175	m3u8	O Grande Roubo do Louvre: O Crime Minuto a Minuto	
 1610413	129	mp4	A Última Aventura: Nos Bastidores de Stranger Things 5	
 1465743	127	m3u8	Wizkid: De Lagos Para o Mundo	
+8926	118586	mp4	Depois da Escola	
 1451022	118327	m3u8	Medley	
 1192174	118325	m3u8	O Negociador	
 1205307	118275	m3u8	A Mulher de Rosa	
@@ -11714,6 +11716,10 @@
 1268609	62	mp4	Pavana	
 1316092	58	m3u8	“O Morro dos Ventos Uivantes”	
 1131822	53	m3u8	Traição Entre Amigas	
+332755	118585	mp4	Possivelmente em Michigan	
+49303	118584	mp4	Sodomites	
+41966	118583	mp4	Pin - Uma Jornada Além da Loucura	
+27791	118581	mp4	Mórbido Silêncio	
 1500890	118241	m3u8	A Caixa do Demônio	
 1419806	118238	m3u8	Virtuosas	
 1645603	118227	m3u8	Night of the Living Dead	
