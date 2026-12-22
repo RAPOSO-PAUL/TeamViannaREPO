@@ -1,6 +1,6 @@
 # Relatório da aba temática
 
-Rodada de 21/12/2026 13:40 (Brasília).
+Rodada de 22/12/2026 11:50 (Brasília).
 
 Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 
@@ -349,7 +349,7 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `345` De Olhos Bem Fechados — palavra-chave "christmas party"
 - `364` Batman: O Retorno — palavra-chave "christmas"
 - `508` Simplesmente Amor — palavra-chave "christmas"
-- `562` Duro de Matar — palavra-chave "christmas party"
+- `562` Duro de Matar — palavra-chave "christmas"
 - `671` Harry Potter e a Pedra Filosofal — palavra-chave "christmas"
 - `672` Harry Potter e a Câmara Secreta — palavra-chave "christmas"
 - `771` Esqueceram de Mim — palavra-chave "christmas"
