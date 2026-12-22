@@ -1,4 +1,5 @@
-#gerado	1797894346193
+#gerado	1797922226976
+940009	118590	m3u8	Ray Gunn	
 1873133	118247	m3u8	A Divina Comédia: Inferno	
 1519780	118244	m3u8	O Diário de um Banana no Natal: Apertem os Cintos	
 1817736	118237	m3u8	Corredora: A Rena que Mudou o Natal	
@@ -1455,6 +1456,7 @@
 714	114	m3u8	007: O Amanhã Nunca Morre	
 1234731	107	mp4	Anaconda	
 840464	90	mp4	Destruição Final 2	
+1272405	118593	m3u8	Kung Fu	
 1417487	118328	m3u8	Roubo pelos Mares 2	
 1625106	118239	m3u8	Permafrost	
 1078446	118231	m3u8	Noite Ainda Mais Infeliz	
@@ -3560,6 +3562,8 @@
 1361154	263	m3u8	Plantão de Natal	
 1325888	262	m3u8	A Carta de Natal	
 1030969	244	m3u8	Uma Faísca de Natal	
+1619544	118591	m3u8	Felicidades	
+1282159	118589	m3u8	Vamos Ter Um Bebê!	
 308084	118582	mp4	Tangerina	
 1600653	118326	m3u8	12 Encontros Antes do Natal	
 1620662	118271	m3u8	Os Campeões	
@@ -6137,6 +6141,7 @@
 1062907	55	mp4	Matador Improvável	
 1310871	39	mp4	A Marca do Mal	
 681434	34	m3u8	Conselhos De Um Serial Killer Aposentado	
+1861774	118592	m3u8	Quando o Mundo Para	
 1824685	118246	m3u8	Quem Matou a Viúva do Banqueiro?	
 1732479	118242	m3u8	A 14ª Emenda	
 1158642	118210	mp4	Jean-Michel Basquiat	
@@ -6653,6 +6658,10 @@
 1588671	175	m3u8	O Grande Roubo do Louvre: O Crime Minuto a Minuto	
 1610413	129	mp4	A Última Aventura: Nos Bastidores de Stranger Things 5	
 1465743	127	m3u8	Wizkid: De Lagos Para o Mundo	
+1468839	118596	m3u8	Peça Para Solidão Solo	
+1353471	118595	m3u8	Na Mão do Palhaço	
+1787868	118594	m3u8	Quem é Reinaldo?	
+763426	118588	m3u8	Mãe dos Apóstolos	
 8926	118586	mp4	Depois da Escola	
 1451022	118327	m3u8	Medley	
 1192174	118325	m3u8	O Negociador	
@@ -11204,6 +11213,7 @@
 1229563	333	m3u8	A Onda	
 1371185	154	m3u8	Song Sung Blue: Um Sonho a Dois	
 1442908	69	m3u8	Os Cantores	
+1220314	118597	m3u8	Natal na Fazenda da Família Carbell	
 1125822	118234	m3u8	Amor Fora do Mapa	
 1866031	118197	mp4	Sing: Holiday Dance-Off	
 1298472	117956	m3u8	Caindo Como Flocos de Neve	
