@@ -1,4 +1,6 @@
-#gerado	1797922226976
+#gerado	1797955030891
+989730	118655	m3u8	Mononoke - O Filme: O Fantasma na Chuva	
+572154	118620	m3u8	Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai	
 940009	118590	m3u8	Ray Gunn	
 1873133	118247	m3u8	A Divina Comédia: Inferno	
 1519780	118244	m3u8	O Diário de um Banana no Natal: Apertem os Cintos	
@@ -464,7 +466,6 @@
 15981	29655	m3u8	Dead Leaves	
 50168	29619	m3u8	Turma da Mônica em Cine Gibi 4: Meninos e Meninas	
 24662	29615	mp4	Gatos Não Sabem Dançar	
-51985	29380	m3u8	Um Natal Bom Pra Cachorro	
 15016	22834	mp4	Barbie: Lago dos Cisnes	
 15906	20337	mp4	Barbie e a Magia de Aladus	
 149	17903	mp4	Akira	
@@ -866,6 +867,7 @@
 1575337	122	mp4	Kaguya: A Princesa Espacial	
 1167307	111	mp4	Davi: Nasce Um Rei	
 1497970	44	mp4	Tom e Jerry: Uma Aventura no Museu	
+933452	118636	m3u8	PAW Patrol: Mission Big Screen	
 1538497	117494	m3u8	Enfeitiçadas: Bem-vindos a Hexe	
 9259	116858	mp4	Bibi, A Bruxinha	
 1063966	112973	m3u8	As Aventuras na Terra de Asha	
@@ -1456,6 +1458,14 @@
 714	114	m3u8	007: O Amanhã Nunca Morre	
 1234731	107	mp4	Anaconda	
 840464	90	mp4	Destruição Final 2	
+558449	118673	m3u8	Gladiador 2	
+2017	118642	m3u8	Sem Risco Aparente	
+845861	118639	m3u8	Cerco ao Terror: Ataque ao Templo	
+1279947	118629	m3u8	Soldado em Fúria	
+1217602	118617	m3u8	Missão: Improvável	
+1489180	118616	m3u8	Elite Target	
+1305717	118612	m3u8	Zona de Caça	
+1684737	118601	m3u8	Ice-Pocalypse	
 1272405	118593	m3u8	Kung Fu	
 1417487	118328	m3u8	Roubo pelos Mares 2	
 1625106	118239	m3u8	Permafrost	
@@ -2123,6 +2133,7 @@
 1617852	78801	mp4	Speed Faster: Velocidade Sem Limites	
 587806	78800	mp4	Ultraman R&B: O Filme - O Cristal da União	
 45610	77702	mp4	Redenção	
+73245	77700	m3u8	劇場版 BLEACH 地獄篇	
 755566	76827	mp4	Dupla Jornada	
 9386	76643	mp4	Na Linha de Fogo	
 414190	76077	mp4	iBoy	
@@ -3562,6 +3573,19 @@
 1361154	263	m3u8	Plantão de Natal	
 1325888	262	m3u8	A Carta de Natal	
 1030969	244	m3u8	Uma Faísca de Natal	
+693107	118669	m3u8	O Inesperado Acontece	
+1097870	118662	m3u8	Querido Papai Noel	
+939514	118661	m3u8	O Som das Cores	
+1079201	118658	m3u8	Troca de Bebês	
+1098088	118656	m3u8	Passagrana	
+1039659	118653	m3u8	A Informante	
+999602	118647	m3u8	Uma Surpresa de Natal	
+1191611	118646	m3u8	Acampamento com a Mamãe	
+1372793	118632	m3u8	Operation War Thunder	
+1077328	118627	m3u8	Golpe de Sorte	
+974573	118626	m3u8	Outro Pequeno Favor	
+1018754	118624	m3u8	Caminhos Tortos	
+850	118607	m3u8	Uma História de Natal	
 1619544	118591	m3u8	Felicidades	
 1282159	118589	m3u8	Vamos Ter Um Bebê!	
 308084	118582	mp4	Tangerina	
@@ -5613,6 +5637,10 @@
 1243460	71	m3u8	Joe e a Viagem de Carro	
 1284505	70	mp4	Férias Forçadas	
 467905	45	mp4	Manual Prático da Vingança Lucrativa	
+1019637	118659	m3u8	O Homem Sem Medo	
+1393614	118651	m3u8	Desconfiança	
+106646	118648	m3u8	O Lobo de Wall Street	
+874705	118641	m3u8	Na Mira dos Assassinos	
 1287520	118233	m3u8	November 1963	
 1032389	117966	m3u8	Tuesday Traders	
 1660400	117963	m3u8	This Is Birmingham	
@@ -6141,6 +6169,8 @@
 1062907	55	mp4	Matador Improvável	
 1310871	39	mp4	A Marca do Mal	
 681434	34	m3u8	Conselhos De Um Serial Killer Aposentado	
+1364590	118663	m3u8	Chris Brown: Uma História de Violência	
+1275980	118644	m3u8	Bad Actor: A Hollywood Ponzi Scheme	
 1861774	118592	m3u8	Quando o Mundo Para	
 1824685	118246	m3u8	Quem Matou a Viúva do Banqueiro?	
 1732479	118242	m3u8	A 14ª Emenda	
@@ -6428,7 +6458,6 @@
 1128720	46017	mp4	Explorando o Desconhecido: Caverna de Ossos	
 1451547	45004	mp4	Sobre Sonhos e Liberdade	
 1442440	38040	mp4	Mamãe Golpista	
-1214554	29986	m3u8	DEVO	
 1699155	29544	mp4	Instinto Materno	
 1642859	15337	m3u8	Iron Maiden: Burning Ambition	
 416211	14700	m3u8	Os Capacetes Brancos	
@@ -6658,6 +6687,14 @@
 1588671	175	m3u8	O Grande Roubo do Louvre: O Crime Minuto a Minuto	
 1610413	129	mp4	A Última Aventura: Nos Bastidores de Stranger Things 5	
 1465743	127	m3u8	Wizkid: De Lagos Para o Mundo	
+1380717	118668	m3u8	Summer Rain	
+1223663	118667	m3u8	Rita	
+809366	118660	m3u8	Alegria	
+1214266	118640	m3u8	Te Espero no Fim da Jornada	
+714889	118637	m3u8	Os Delinquentes	
+928118	118633	m3u8	A Contadora de Filmes	
+1263885	118628	m3u8	Tebusan Dosa	
+1128655	118623	m3u8	O Surfista	
 1468839	118596	m3u8	Peça Para Solidão Solo	
 1353471	118595	m3u8	Na Mão do Palhaço	
 1787868	118594	m3u8	Quem é Reinaldo?	
@@ -9932,6 +9969,7 @@
 1566269	205	mp4	A Magia Começa na Rocha Encantada	
 876487	138	m3u8	Uma Equipe Boa pra Cachorro	
 1366745	126	m3u8	PAPAI X DOIS	
+803796	118622	m3u8	Guerreiras do K-Pop	
 1567605	113182	m3u8	Ebenezer e os Fantasmas do Natal	
 11511	105686	mp4	Kazaam	
 14219	105682	mp4	Skinwalkers - Amaldiçoados	
@@ -10285,6 +10323,10 @@
 1220802	2734	m3u8	Was Once a Hero	
 634524	2171	m3u8	Terra dos Bravos	
 648878	1195	mp4	Eddington	
+1189205	118645	m3u8	Mistério no Ártico	
+335984	118625	m3u8	Blade Runner 2049	
+1061474	118619	m3u8	Superman	
+916728	118618	m3u8	Missão Titã	
 1003596	118269	mp4	Vingadores: Doutor Destino	
 1198746	118236	m3u8	Above the Below	
 1170608	118203	m3u8	Duna: Parte Três	
@@ -10942,6 +10984,7 @@
 792293	1225	mp4	Dinheiro Fácil	
 850165	1219	mp4	Garra de Ferro	
 1265344	889	m3u8	Deu Match: A Rainha de Apps de Namoro	
+1311793	118649	m3u8	The Killer With No Name	
 1623160	118199	mp4	Em Nome de Outro	
 10842	117719	mp4	Boca do Inferno	
 308704	116867	mp4	A Misteriosa Morte de Pérola	
@@ -11120,6 +11163,7 @@
 207932	371	mp4	Inferno	
 1290432	216	mp4	Vida Privada	
 680493	83	mp4	Terror em Silent Hill: Regresso Para o Inferno	
+1180629	118654	m3u8	Kneecap: Música e Liberdade	
 1391239	118276	m3u8	A Grande Estreia	
 1452168	118235	m3u8	Behemoth! Uma Vida Composta em Peças	
 1559980	112975	m3u8	Gospel de Natal	
@@ -11213,6 +11257,9 @@
 1229563	333	m3u8	A Onda	
 1371185	154	m3u8	Song Sung Blue: Um Sonho a Dois	
 1442908	69	m3u8	Os Cantores	
+1234811	118657	m3u8	Nosso Segredinho	
+1100642	118652	m3u8	Uma Mensagem Antes do Natal	
+1127936	118650	m3u8	Uma Valsa de Natal em Paris	
 1220314	118597	m3u8	Natal na Fazenda da Família Carbell	
 1125822	118234	m3u8	Amor Fora do Mapa	
 1866031	118197	mp4	Sing: Holiday Dance-Off	
@@ -11726,6 +11773,18 @@
 1268609	62	mp4	Pavana	
 1316092	58	m3u8	“O Morro dos Ventos Uivantes”	
 1131822	53	m3u8	Traição Entre Amigas	
+1505358	118672	m3u8	Death's Sonata	
+1030983	118665	m3u8	O Jogo da Garrafa	
+1089123	118664	m3u8	Maldição do Passado	
+1199974	118638	m3u8	Párvulos: Filhos do Apocalipse	
+1176196	118635	m3u8	Bangsal Isolasi	
+1363818	118634	m3u8	Souls of the Damned	
+1330421	118615	m3u8	Lago dos Ossos	
+1433497	118611	m3u8	Scarytales And Deadtime Stories	
+1575535	118609	m3u8	Tormento	
+801937	118608	m3u8	Natal Sangrento	
+1566001	118605	m3u8	VHS Summer Camp	
+1662599	118602	m3u8	The Mummy: Bride of the Dead	
 332755	118585	mp4	Possivelmente em Michigan	
 49303	118584	mp4	Sodomites	
 41966	118583	mp4	Pin - Uma Jornada Além da Loucura	
@@ -13536,6 +13595,12 @@
 1193501	89	mp4	O Som da Morte	
 1473666	87	m3u8	Kombucha	
 1198994	72	mp4	Socorro!	
+1177036	118670	m3u8	Ember in the Woods	
+1107054	118666	m3u8	MIKI	
+117799	118643	m3u8	AmnesiA	
+1091862	118631	m3u8	Diamante Negro	
+1233208	118630	m3u8	Santosh: Vozes da Hierarquia	
+1315702	118614	m3u8	Dalloway	
 1301212	117949	m3u8	Meu Marido, Um Amante e Um Assassino	
 1312325	117944	m3u8	Consequências Paralelas	
 1584855	117943	m3u8	실낙원	
