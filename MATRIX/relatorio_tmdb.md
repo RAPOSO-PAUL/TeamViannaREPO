@@ -1,9 +1,9 @@
 # Relatório do TMDB
 
-Rodada de 22/12/2026 11:50 (Brasília).
+Rodada de 23/12/2026 11:41 (Brasília).
 
 - Catálogo: 18155 filmes e 1329 séries
-- Consultados nesta rodada: 1369 (0 novos)
+- Consultados nesta rodada: 1409 (0 novos)
 - Removidos (saíram do catálogo): 0
 - Falhas (o robô tenta de novo depois): 0
 
