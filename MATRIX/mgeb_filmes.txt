@@ -1,4 +1,4 @@
-#gerado	1798072149861
+#gerado	1798102731319
 989730	118655	m3u8	Mononoke - O Filme: O Fantasma na Chuva	
 572154	118620	m3u8	Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai	
 940009	118590	m3u8	Ray Gunn	
@@ -10328,7 +10328,7 @@
 335984	118625	m3u8	Blade Runner 2049	
 1061474	118619	m3u8	Superman	
 916728	118618	m3u8	Missão Titã	
-1003596	118269	mp4	Vingadores: Doutor Destino	
+1003596	118269	m3u8	Vingadores: Doutor Destino	
 1198746	118236	m3u8	Above the Below	
 1170608	118203	m3u8	Duna: Parte Três	
 434853	117953	m3u8	À Beira do Colapso	
