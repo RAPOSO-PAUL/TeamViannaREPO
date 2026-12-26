@@ -1,4 +1,4 @@
-#gerado	1798311428127
+#gerado	1798328735734
 989730	118655	m3u8	Mononoke - O Filme: O Fantasma na Chuva	
 572154	118620	m3u8	Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai	
 940009	118590	m3u8	Ray Gunn	
@@ -830,7 +830,7 @@
 366672	1294	mp4	O Lendário Cão Guerreiro	
 900667	1292	mp4	One Piece Film: Red	
 93456	1262	m3u8	Meu Malvado Favorito 2	
-614930	1242	mp4	As Tartarugas Ninja: Caos Mutante	
+614930	1242	m3u8	As Tartarugas Ninja: Caos Mutante	
 508883	1216	mp4	O Menino e a Garça	
 936108	1199	mp4	Smurfs	
 269149	1173	m3u8	Zootopia: Essa Cidade é o Bicho	
@@ -1458,6 +1458,7 @@
 714	114	m3u8	007: O Amanhã Nunca Morre	
 1234731	107	mp4	Anaconda	
 840464	90	mp4	Destruição Final 2	
+1562642	118682	m3u8	O Anjo da Liberdade	
 558449	118673	m3u8	Gladiador 2	
 2017	118642	m3u8	Sem Risco Aparente	
 845861	118639	m3u8	Cerco ao Terror: Ataque ao Templo	
@@ -6169,6 +6170,7 @@
 1062907	55	mp4	Matador Improvável	
 1310871	39	mp4	A Marca do Mal	
 681434	34	m3u8	Conselhos De Um Serial Killer Aposentado	
+1843733	118681	m3u8	The King's Trust: Um Legado Real	
 1364590	118663	m3u8	Chris Brown: Uma História de Violência	
 1275980	118644	m3u8	Bad Actor: A Hollywood Ponzi Scheme	
 1861774	118592	m3u8	Quando o Mundo Para	
