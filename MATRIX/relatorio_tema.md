@@ -1,14 +1,14 @@
 # Relatório da aba temática
 
-Rodada de 26/12/2026 10:59 (Brasília).
+Rodada de 27/12/2026 11:16 (Brasília).
 
 Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 
 ## NATAL
 
 - Datas: 10-21 a 01-06 · ativo: True
-- **539 filmes** e **5 séries**
-- Animação: 62 filmes, 1 séries
+- **540 filmes** e **5 séries**
+- Animação: 64 filmes, 1 séries
 - Família: 123 filmes, 1 séries
 - Clássicos: 9 filmes, 0 séries
 - Romances: 215 filmes, 0 séries
@@ -391,6 +391,7 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `81188` A Origem dos Guardiões — palavra-chave "christmas"
 - `91417` Dragões: O Presente do Fúria da Noite — palavra-chave "christmas"
 - `97481` A Confissão — palavra-chave "christmas"
+- `118727` The Life & Adventures of Santa Claus — palavra-chave "christmas"
 - `139761` Terror em Sutterville — palavra-chave "christmas"
 - `154030` Pânico na Torre — palavra-chave "christmas"
 - `158423` Max — palavra-chave "christmas"
@@ -414,7 +415,6 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `413990` Pottersville - Quanto Mais Selvagem Melhor — palavra-chave "christmas"
 - `419680` Pai em Dose Dupla 2 — palavra-chave "christmas"
 - `426543` O Quebra-Nozes e os Quatro Reinos — palavra-chave "christmas"
-- `454467` Noelle — palavra-chave "christmas"
 
 ### Séries
 
