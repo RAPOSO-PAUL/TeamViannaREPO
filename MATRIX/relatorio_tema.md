@@ -1,6 +1,6 @@
 # Relatório da aba temática
 
-Rodada de 27/12/2026 11:16 (Brasília).
+Rodada de 28/12/2026 14:31 (Brasília).
 
 Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 
