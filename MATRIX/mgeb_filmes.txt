@@ -1,4 +1,4 @@
-#gerado	1798397790509
+#gerado	1798416015389
 989730	118655	m3u8	Mononoke - O Filme: O Fantasma na Chuva	
 572154	118620	m3u8	Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai	
 940009	118590	m3u8	Ray Gunn	
@@ -346,7 +346,7 @@
 18269	85552	m3u8	A Dama e o Vagabundo II: As Aventuras de Banzé	
 449574	82795	mp4	Godzilla: Planeta dos Monstros	
 567788	78942	mp4	Oddbods: Natal Atrapalhado	
-343977	78921	m3u8	Tom e Jerry: Aventura com Jonny Quest	
+343977	78921	mp4	Tom e Jerry: Aventura com Jonny Quest	
 21078	78920	m3u8	Tom e Jerry: Rumo à Marte	
 1142149	78803	mp4	A Garota que Chorava Pérolas	
 567785	77745	mp4	Oddbods: Festinha Monstruosa	
