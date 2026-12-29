@@ -120,6 +120,11 @@
           "embed": "https://redecanais.care/canais-de-tv/player3/live.php?etv=sbtsp"
         },
 		{
+          "nome": "SBT SP HD8",
+          "imagem": "https://i.ibb.co/3YyS0z2F/sbt-sp.jpg",
+          "embed": "https://embedprime.lat/e/?canal=ae"
+        },
+		{
           "nome": "GLOBO SP HD1",
           "imagem": "https://i.ibb.co/MyrMxs7q/globsp.jpg",
           "embed": "iframe:https://embedcanaisdetv.xyz/e/index.php?canal=globosp"
