@@ -1,4 +1,4 @@
-#gerado	1798485163320
+#gerado	1798513358178
 989730	118655	m3u8	Mononoke - O Filme: O Fantasma na Chuva	
 572154	118620	m3u8	Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai	
 940009	118590	m3u8	Ray Gunn	
@@ -867,6 +867,8 @@
 1575337	122	mp4	Kaguya: A Princesa Espacial	
 1167307	111	mp4	Davi: Nasce Um Rei	
 1497970	44	mp4	Tom e Jerry: Uma Aventura no Museu	
+1260649	118707	m3u8	Jumanji: Mundo Real	
+12445	118680	mp4	Harry Potter e as Relíquias da Morte - Parte 2	
 933452	118636	m3u8	PAW Patrol: Mission Big Screen	
 1538497	117494	m3u8	Enfeitiçadas: Bem-vindos a Hexe	
 9259	116858	mp4	Bibi, A Bruxinha	
@@ -1458,6 +1460,7 @@
 714	114	m3u8	007: O Amanhã Nunca Morre	
 1234731	107	mp4	Anaconda	
 840464	90	mp4	Destruição Final 2	
+1409643	118712	m3u8	Abel Ernest Tembo's Suspect	
 1562642	118682	m3u8	O Anjo da Liberdade	
 558449	118673	m3u8	Gladiador 2	
 2017	118642	m3u8	Sem Risco Aparente	
@@ -3574,6 +3577,9 @@
 1361154	263	m3u8	Plantão de Natal	
 1325888	262	m3u8	A Carta de Natal	
 1030969	244	m3u8	Uma Faísca de Natal	
+1501451	118734	m3u8	Do Us Part	
+1501342	118708	m3u8	49 Miles More	
+1507442	118688	m3u8	Flush	
 693107	118669	m3u8	O Inesperado Acontece	
 1097870	118662	m3u8	Querido Papai Noel	
 939514	118661	m3u8	O Som das Cores	
@@ -6689,6 +6695,12 @@
 1588671	175	m3u8	O Grande Roubo do Louvre: O Crime Minuto a Minuto	
 1610413	129	mp4	A Última Aventura: Nos Bastidores de Stranger Things 5	
 1465743	127	m3u8	Wizkid: De Lagos Para o Mundo	
+1475440	118720	m3u8	Beyond Belief	
+1791620	118717	m3u8	Awakening - Der letzte Traum	
+1241046	118711	m3u8	A Prayer for the Dying	
+1769438	118710	m3u8	A Modest Killing	
+1771765	118702	m3u8	The Dog Bite Murders	
+1280015	118699	m3u8	Sunny Dancer	
 50392	118675	mp4	Mensagem do Além	
 1380717	118668	m3u8	Summer Rain	
 1223663	118667	m3u8	Rita	
@@ -9548,6 +9560,7 @@
 1032892	42	mp4	Em Um Piscar de Olhos	
 1629382	37	mp4	Street Flow 3	
 1317288	36	m3u8	Marty Supreme	
+1655538	118706	m3u8	The One	
 1197662	118273	m3u8	Um Natal Diferente	
 1178532	118272	m3u8	O Menino e o Panda	
 54113	116870	mp4	A Princesa Encantada II: O Segredo do Castelo	
@@ -10227,6 +10240,7 @@
 419831	211	mp4	Caçadora de Gigantes	
 967941	150	m3u8	Wicked: Parte II	
 1043197	47	m3u8	O Monstro do Meu Quarto	
+1751762	118724	m3u8	Buckskin 2	
 1669915	105644	m3u8	Angel and the Badman	
 259611	105602	mp4	Frontera	
 354110	105557	mp4	O Retorno de John Henry	
@@ -10326,6 +10340,8 @@
 1220802	2734	m3u8	Was Once a Hero	
 634524	2171	m3u8	Terra dos Bravos	
 648878	1195	mp4	Eddington	
+1739317	118735	m3u8	Echoes of Tomorrow	
+1492252	118731	m3u8	Cyber Protocol	
 1189205	118645	m3u8	Mistério no Ártico	
 335984	118625	m3u8	Blade Runner 2049	
 1061474	118619	m3u8	Superman	
@@ -10891,6 +10907,7 @@
 1380279	2329	m3u8	Perturbado Pelo Passado	
 1254135	2227	mp4	13 Dias, 13 Noites	
 652	1455	m3u8	Tróia	
+1474688	118705	m3u8	The Legend of Van Dorn	
 1532610	118274	m3u8	INK	
 1287145	117511	m3u8	Madfabulous	
 1458300	112982	m3u8	The Mosquito Bowl	
@@ -10987,6 +11004,8 @@
 792293	1225	mp4	Dinheiro Fácil	
 850165	1219	mp4	Garra de Ferro	
 1265344	889	m3u8	Deu Match: A Rainha de Apps de Namoro	
+1531537	118715	m3u8	Anthima Kshanagalu	
+1765587	118709	m3u8	A Ghost at Gilmore House	
 1311793	118649	m3u8	The Killer With No Name	
 1623160	118199	mp4	Em Nome de Outro	
 10842	117719	mp4	Boca do Inferno	
@@ -11776,6 +11795,23 @@
 1268609	62	mp4	Pavana	
 1316092	58	m3u8	“O Morro dos Ventos Uivantes”	
 1131822	53	m3u8	Traição Entre Amigas	
+1406253	118733	m3u8	Devour	
+1799907	118732	m3u8	Death Mask	
+1632759	118729	m3u8	Creature of the Pines	
+1546530	118727	m3u8	Cat Cam	
+1622490	118722	m3u8	Blue Murder	
+1506835	118721	m3u8	Blood Shine	
+1605094	118719	m3u8	Beliath	
+1801260	118718	m3u8	Be Our Guests 2	
+1756464	118714	m3u8	American Ripper Unleashed	
+1568089	118713	m3u8	Air Shift	
+1462861	118698	m3u8	Ilha das Aranhas	
+1661855	118696	m3u8	Night Terror	
+1617448	118694	m3u8	Marrow	
+1695366	118691	m3u8	Grizzly Bear Massacre	
+1748756	118689	m3u8	Gaskins: The Hitchhiker Killer	
+1590666	118687	m3u8	'Ain	
+1743098	118686	m3u8	Evel	
 1505358	118672	m3u8	Death's Sonata	
 1030983	118665	m3u8	O Jogo da Garrafa	
 1089123	118664	m3u8	Maldição do Passado	
@@ -13598,6 +13634,13 @@
 1193501	89	mp4	O Som da Morte	
 1473666	87	m3u8	Kombucha	
 1198994	72	mp4	Socorro!	
+1767464	118723	m3u8	Breaking Point	
+1755665	118716	m3u8	Assassin Within	
+1735893	118703	m3u8	The Hunted	
+1749021	118701	m3u8	The Babysitter’s Double Life	
+1784957	118697	m3u8	Sins of an Amish Husband	
+1777826	118695	m3u8	My Cherie Amour	
+1767447	118690	m3u8	God of This Age	
 1177036	118670	m3u8	Ember in the Woods	
 1107054	118666	m3u8	MIKI	
 117799	118643	m3u8	AmnesiA	
