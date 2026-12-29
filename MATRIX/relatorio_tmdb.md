@@ -1,9 +1,9 @@
 # Relatório do TMDB
 
-Rodada de 28/12/2026 14:31 (Brasília).
+Rodada de 29/12/2026 12:39 (Brasília).
 
 - Catálogo: 18155 filmes e 1329 séries
-- Consultados nesta rodada: 1398 (0 novos)
+- Consultados nesta rodada: 1451 (0 novos)
 - Removidos (saíram do catálogo): 0
 - Falhas (o robô tenta de novo depois): 0
 
@@ -15,6 +15,7 @@ Confira o `tmdb_id` destes no catálogo.
 - movie `940733` — https://www.themoviedb.org/movie/940733
 - movie `1012404` — https://www.themoviedb.org/movie/1012404
 - movie `1123170` — https://www.themoviedb.org/movie/1123170
+- movie `1382341` — https://www.themoviedb.org/movie/1382341
 - movie `1628448` — https://www.themoviedb.org/movie/1628448
 - movie `1738197` — https://www.themoviedb.org/movie/1738197
 - movie `1741933` — https://www.themoviedb.org/movie/1741933
