@@ -1,4 +1,4 @@
-#gerado	1798579078709
+#gerado	1798598823161
 989730	118655	m3u8	Mononoke - O Filme: O Fantasma na Chuva	
 572154	118620	m3u8	Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai	
 940009	118590	m3u8	Ray Gunn	
@@ -839,6 +839,7 @@
 1241982	1110	m3u8	Moana 2	
 1184918	1095	mp4	Robô Selvagem	
 698687	1087	m3u8	Transformers: O Início	
+9907	1080	mp4	O Segredo dos Animais	
 324857	1034	mp4	Homem-Aranha: No Aranhaverso	
 569094	1032	mp4	Homem-Aranha: Através do Aranhaverso	
 41216	934	mp4	A Lenda dos Guardiões	
@@ -6743,7 +6744,7 @@
 1165655	117515	m3u8	Mistura	
 1366544	117513	m3u8	Melaleuca	
 1584260	117508	m3u8	Learning You	
-1792069	117460	m3u8	A Última Semana de Jesus	
+1792069	117460	mp4	A Última Semana de Jesus	
 1599230	117442	m3u8	Elsinore	
 1286656	117432	m3u8	Eu Sou o Rocky	
 1211921	117416	mp4	A História de uma Campeã	
