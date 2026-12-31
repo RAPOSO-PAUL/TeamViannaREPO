@@ -1,9 +1,9 @@
 # Relatório do TMDB
 
-Rodada de 30/12/2026 11:54 (Brasília).
+Rodada de 31/12/2026 12:06 (Brasília).
 
 - Catálogo: 18155 filmes e 1329 séries
-- Consultados nesta rodada: 1343 (0 novos)
+- Consultados nesta rodada: 1379 (0 novos)
 - Removidos (saíram do catálogo): 0
 - Falhas (o robô tenta de novo depois): 0
 
@@ -21,6 +21,7 @@ Confira o `tmdb_id` destes no catálogo.
 - movie `1741933` — https://www.themoviedb.org/movie/1741933
 - movie `1753955` — https://www.themoviedb.org/movie/1753955
 - movie `1771512` — https://www.themoviedb.org/movie/1771512
+- movie `1778837` — https://www.themoviedb.org/movie/1778837
 - movie `1792912` — https://www.themoviedb.org/movie/1792912
 - movie `1806341` — https://www.themoviedb.org/movie/1806341
 - movie `1825836` — https://www.themoviedb.org/movie/1825836
@@ -47,6 +48,7 @@ Confira o `tmdb_id` destes no catálogo.
 - movie `394501` Luta contra os Hackers
 - movie `427132` Afonso Padilha: Isso Tem que Dar Certo
 - movie `468504` Mate o Rei
+- movie `516373` Tudo de uma Vez
 - movie `553301` Your Name
 - movie `556378` Paths
 - movie `574781` The After Party
@@ -79,7 +81,6 @@ Confira o `tmdb_id` destes no catálogo.
 - movie `1602886` Detroiters
 - movie `1615435` Galinha Pintadinha Mini na Telona
 - movie `1643801` Astro Boy
-- movie `1778837` RPG
 - movie `1798468` The Last Man on Earth
 - movie `1826536` Gravity Falls: Weirdmageddon
 - movie `1831498` Animaniacs
