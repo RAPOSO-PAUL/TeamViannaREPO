@@ -1,4 +1,4 @@
-#gerado	1798679247761
+#gerado	1798709647781
 989730	118655	m3u8	Mononoke - O Filme: O Fantasma na Chuva	
 572154	118620	m3u8	Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai	
 940009	118590	m3u8	Ray Gunn	
@@ -1461,6 +1461,7 @@
 714	114	m3u8	007: O Amanhã Nunca Morre	
 1234731	107	mp4	Anaconda	
 840464	90	mp4	Destruição Final 2	
+1122030	118755	m3u8	Alpha	
 1409643	118712	m3u8	Abel Ernest Tembo's Suspect	
 1562642	118682	m3u8	O Anjo da Liberdade	
 558449	118673	m3u8	Gladiador 2	
@@ -3050,7 +3051,7 @@
 1271895	3668	mp4	96 Minutos	
 51859	3650	m3u8	Trigun: Badlands Rumble	
 1260794	3646	m3u8	Resurrection Road	
-1438203	3559	m3u8	SHOGUN'S NINJA-将軍乃忍者-	
+1438203	3559	mp4	SHOGUN'S NINJA-将軍乃忍者-	
 1223601	3535	mp4	SISU: Estrada da Vingança	
 1439112	3531	mp4	Farejando Vingança 2: Cidade dos Lobos	
 1293167	3513	mp4	Protocolo de Fuga	
@@ -6696,6 +6697,7 @@
 1588671	175	m3u8	O Grande Roubo do Louvre: O Crime Minuto a Minuto	
 1610413	129	mp4	A Última Aventura: Nos Bastidores de Stranger Things 5	
 1465743	127	m3u8	Wizkid: De Lagos Para o Mundo	
+1213643	118756	m3u8	Killing Castro	
 1475440	118720	m3u8	Beyond Belief	
 1791620	118717	m3u8	Awakening - Der letzte Traum	
 1241046	118711	m3u8	A Prayer for the Dying	
