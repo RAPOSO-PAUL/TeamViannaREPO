@@ -1,9 +1,9 @@
 # Relatório do TMDB
 
-Rodada de 31/12/2026 12:06 (Brasília).
+Rodada de 01/01/2027 12:38 (Brasília).
 
 - Catálogo: 18155 filmes e 1329 séries
-- Consultados nesta rodada: 1379 (0 novos)
+- Consultados nesta rodada: 1389 (0 novos)
 - Removidos (saíram do catálogo): 0
 - Falhas (o robô tenta de novo depois): 0
 
@@ -82,7 +82,6 @@ Confira o `tmdb_id` destes no catálogo.
 - movie `1615435` Galinha Pintadinha Mini na Telona
 - movie `1643801` Astro Boy
 - movie `1798468` The Last Man on Earth
-- movie `1826536` Gravity Falls: Weirdmageddon
 - movie `1831498` Animaniacs
 - movie `1838887` Paraíso
 - tv `9923` Miracle Workers

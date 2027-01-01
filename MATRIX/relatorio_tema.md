@@ -1,13 +1,13 @@
 # Relatório da aba temática
 
-Rodada de 31/12/2026 12:06 (Brasília).
+Rodada de 01/01/2027 12:38 (Brasília).
 
 Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 
 ## NATAL
 
 - Datas: 10-21 a 01-06 · ativo: True
-- **540 filmes** e **5 séries**
+- **539 filmes** e **5 séries**
 - Animação: 64 filmes, 1 séries
 - Família: 123 filmes, 1 séries
 - Clássicos: 9 filmes, 0 séries
@@ -410,11 +410,11 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `323262` Holidays — palavra-chave "christmas"
 - `355547` A Estrela de Belém — palavra-chave "christmas"
 - `360920` O Grinch — palavra-chave "christmas"
-- `396940` Tempos Obscuros — palavra-chave "christmas tree"
 - `406994` Perigo Próximo — palavra-chave "christmas"
 - `413990` Pottersville - Quanto Mais Selvagem Melhor — palavra-chave "christmas"
 - `419680` Pai em Dose Dupla 2 — palavra-chave "christmas"
 - `426543` O Quebra-Nozes e os Quatro Reinos — palavra-chave "christmas"
+- `454467` Noelle — palavra-chave "christmas"
 
 ### Séries
 
