@@ -1,4 +1,5 @@
-#gerado	1798822064499
+#gerado	1798847470623
+1892828	118759	m3u8	O 4º Rei Mago	
 989730	118655	m3u8	Mononoke - O Filme: O Fantasma na Chuva	
 572154	118620	m3u8	Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai	
 940009	118590	m3u8	Ray Gunn	
@@ -1215,7 +1216,7 @@
 2270	13170	mp4	Stardust: O Mistério da Estrela	
 127533	13142	mp4	Samurai X: O Filme	
 577242	13131	m3u8	Kaamelott: Parte 1	
-8844	12844	mp4	Jumanji	
+8844	12844	m3u8	Jumanji	
 559907	12290	mp4	A Lenda do Cavaleiro Verde	
 892527	12105	mp4	King - Meu Melhor Amigo	
 696806	12104	mp4	O Projeto Adam	
@@ -2129,7 +2130,7 @@
 348060	82694	mp4	Esquadrão de Elite	
 11198	82606	mp4	City Hunter: O Caçador de Encrencas	
 38321	82532	mp4	Padre	
-1153576	82530	mp4	Street Fighter	
+1153576	82530	m3u8	Street Fighter	
 48340	81004	mp4	Santuário	
 718949	79342	mp4	Impasse	
 351901	78823	mp4	12 Rounds 3: Caçada Mortal	
@@ -2286,7 +2287,7 @@
 137094	40014	mp4	Operação Sombra: Jack Ryan	
 6978	40003	mp4	Os Aventureiros do Bairro Proibido	
 11568	39957	mp4	Os Irmãos Cara de Pau 2000	
-1266	39930	mp4	Os Reis da Rua	
+1266	39930	m3u8	Os Reis da Rua	
 581644	39923	mp4	Os Renegados	
 1064835	39912	mp4	The Seven Deadly Sins: Fúria de Edimburgo – Parte 2	
 984	39786	mp4	Perseguidor Implacável	
@@ -6697,6 +6698,7 @@
 1588671	175	m3u8	O Grande Roubo do Louvre: O Crime Minuto a Minuto	
 1610413	129	mp4	A Última Aventura: Nos Bastidores de Stranger Things 5	
 1465743	127	m3u8	Wizkid: De Lagos Para o Mundo	
+1451130	118758	m3u8	É Tempo de Amoras	
 1213643	118756	m3u8	Killing Castro	
 1475440	118720	m3u8	Beyond Belief	
 1791620	118717	m3u8	Awakening - Der letzte Traum	
