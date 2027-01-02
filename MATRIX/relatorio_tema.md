@@ -1,6 +1,6 @@
 # Relatório da aba temática
 
-Rodada de 01/01/2027 12:38 (Brasília).
+Rodada de 02/01/2027 11:17 (Brasília).
 
 Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 
@@ -350,7 +350,6 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `364` Batman: O Retorno — palavra-chave "christmas"
 - `508` Simplesmente Amor — palavra-chave "christmas"
 - `562` Duro de Matar — palavra-chave "christmas"
-- `671` Harry Potter e a Pedra Filosofal — palavra-chave "christmas"
 - `672` Harry Potter e a Câmara Secreta — palavra-chave "christmas"
 - `771` Esqueceram de Mim — palavra-chave "christmas"
 - `772` Esqueceram de Mim 2: Perdido em Nova York — palavra-chave "christmas"
@@ -415,6 +414,7 @@ Legenda: ❌ = a sinopse bateu, mas um dos `excluir_termos` barrou.
 - `419680` Pai em Dose Dupla 2 — palavra-chave "christmas"
 - `426543` O Quebra-Nozes e os Quatro Reinos — palavra-chave "christmas"
 - `454467` Noelle — palavra-chave "christmas"
+- `460793` Olaf em uma Nova Aventura Congelante de Frozen — palavra-chave "christmas"
 
 ### Séries
 

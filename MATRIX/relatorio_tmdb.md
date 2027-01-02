@@ -1,9 +1,9 @@
 # Relatório do TMDB
 
-Rodada de 01/01/2027 12:38 (Brasília).
+Rodada de 02/01/2027 11:17 (Brasília).
 
 - Catálogo: 18155 filmes e 1329 séries
-- Consultados nesta rodada: 1389 (0 novos)
+- Consultados nesta rodada: 1407 (0 novos)
 - Removidos (saíram do catálogo): 0
 - Falhas (o robô tenta de novo depois): 0
 
